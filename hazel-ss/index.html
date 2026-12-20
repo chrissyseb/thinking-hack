@@ -208,7 +208,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 S.hl=S.hl||{};S.qc=S.qc||{};S.a=S.a||{};S.chk=S.chk||{};
 const SEC=['l1','l2','l3','l4','cn','pr'];
 const tabs=[...document.querySelectorAll('[role=tab]')];
-function show(t){tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));SEC.forEach(s=>$(s).hidden=s!==t);if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);S.tab=t;save()}
+const OPEN=['l1'];document.querySelectorAll('[role=tab]').forEach(b=>{if(!OPEN.includes(b.dataset.t)){b.disabled=true;b.style.opacity='.45';b.style.cursor='not-allowed';b.title='Unlocks after your lesson';b.insertAdjacentText('beforeend',' 🔒')}});
+function show(t){if(!OPEN.includes(t))t='l1';tabs.forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));SEC.forEach(s=>$(s).hidden=s!==t);if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);S.tab=t;save()}
 tabs.forEach(b=>b.onclick=()=>{show(b.dataset.t);scrollTo({top:0})});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(SEC.includes(h))show(h)});
 
