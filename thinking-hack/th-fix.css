@@ -31,4 +31,4 @@ details>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
 
 .dark .by{color:rgba(255,253,246,.72)!important}
 
-/* fit360 */@media (max-width:400px){html body header .brand img:not(#_){max-width:calc(100vw - 150px)!important;height:auto!important}html body header:not(#_){gap:10px}html body .th-menu summary:not(#_){padding-left:16px!important;padding-right:16px!important}}
+/* fit360 */@media (max-width:400px){html body header .brand img:not(#_){height:40px!important;width:auto!important;max-width:none!important;min-width:0}html body .th-menu summary:not(#_){padding-left:14px!important;padding-right:14px!important}}
