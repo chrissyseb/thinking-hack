@@ -34,7 +34,7 @@ Object.keys(AGG).forEach(function(k){var ss=$$('[data-agg="'+k+'"] select');if(!
   run()});
 
 /* Fees (rates from the TH.E rate card) */
-var L=[['P1–P3',55],['P4–P6',65],['Sec 1–2',70],['Sec 3–4',75],['JC / GP',95]],F=[1,2],W=[4,5],S={lvl:1,fq:0,wk:0};
+var L=[['P1–P4',65],['P5–P6 (PSLE)',70],['Sec 1–2',80],['Sec 3–4 (O‑Level)',85],['IP',100],['JC1',90],['JC2',95],['IB',105]],F=[1,2],W=[4,5],S={lvl:1,fq:0,wk:0};
 function fee(){var r=T.fee(L[S.lvl][1],F[S.fq],W[S.wk]);$('#fee-line').textContent=r.line;$('#fee-total').textContent=r.total;$('#fee-trial').textContent=r.trial}
 if($('#fees')){pills('lvl',L.map(function(l){return l[0]+' · $'+l[1]+'/h'}),function(){return S.lvl},function(i){S.lvl=i;fee()});
 pills('fq',F.map(function(f){return f+'× a week'}),function(){return S.fq},function(i){S.fq=i;fee()});
