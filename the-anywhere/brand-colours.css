@@ -1,0 +1,30 @@
+/* TH.E Anywhere: brand colour pass (2026-12-19). Loaded last. Same tokens as the-site (th-polish.css).
+   Hexagon palette only on warm white and ink. No red, brown, navy or gold. Calm, not a rainbow. */
+:root{--yellow:#FFD040;--orange:#FF9C4C;--pink:#D94EAD;--purple:#A666D8;--blue:#5E96E3;--teal:#3ECECE;--green:#7BD974;--magenta:#D94EAD;
+  --hexgrad:linear-gradient(90deg,#FFD040,#FF9C4C,#D94EAD,#A666D8,#5E96E3,#3ECECE,#7BD974);
+  --ok-tint:#EEF8EC;--try-tint:#EEF4FD}
+/* subject cards: each keeps its own hexagon accent colour */
+body.rd .rd-subj i{width:22px;height:22px;border-radius:0;background:var(--c);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+body.rd .rd-subj:hover,body.rd .rd-subj:focus-visible{border-color:var(--c)}
+body.rd .rd-subj:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+/* progress and mastery bars: hexagon gradient */
+.bar i,body.rd .bar i,.meter i,.mastery i{background:var(--hexgrad)!important}
+/* buttons: ink stays the base; brand accents appear on hover and focus */
+.btn:hover,a.btn:hover,button.btn:hover{box-shadow:inset 0 -4px 0 #FFD040,0 0 0 0 transparent}
+.btn:focus-visible,a.btn:focus-visible,button.btn:focus-visible{outline:3px solid #5E96E3;outline-offset:3px}
+.btn.gold{background:#FFD040!important;color:#191A18!important;border-color:#FFD040!important;box-shadow:0 3px 0 #FF9C4C}
+.btn.gold:hover{box-shadow:0 3px 0 #D94EAD}
+/* links: brand colour underline on hover and focus */
+a{text-decoration-color:rgba(25,26,24,.35)}
+a:hover,a:focus-visible{text-decoration-color:#D94EAD}
+/* answers: correct is brand green, a wrong answer is a calm blue (never red) */
+.fb.ok,body.rd #fb.rd-ok{background:#EEF8EC!important;border:1px solid #7BD974!important;border-top-color:#7BD974!important}
+.fb.bad,body.rd #fb.rd-bad{background:#EEF4FD!important;border:1px solid #5E96E3!important;border-top-color:#5E96E3!important}
+.fb.bad .ic,.fb.bad .ic{background:#5E96E3!important;color:#fff!important}
+.fb.ok .ic{background:#7BD974!important;color:#191A18!important}
+/* highlighter marks on key headline words */
+h1 .hl,h2 .hl,.rd-hero h1 em,.rd-hero h1 mark{background-image:linear-gradient(transparent 52%,rgba(255,208,64,.55) 52%,rgba(255,208,64,.55) 92%,transparent 92%)}
+/* Education lockup (img) */
+.lk{display:block;flex:none;width:200px}.lk img{display:block;width:100%;height:auto}
+@media(max-width:720px){.lk{width:150px}}
+footer nav{margin:0 0 8px;font-size:14px}footer nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--ink)}

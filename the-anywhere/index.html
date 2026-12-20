@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en-SG"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TH.E Anywhere: PSLE &amp; SEC practice for Singapore students | Thinking Hack Education</title><meta name="claude:search" content="TH.E Anywhere is a skill-by-skill practice site for Singapore students, P1 to JC. Pick a subject and level, practise one skill at a time, choose Warm-up, Core, Stretch or Challenge questions, and get sent to the base skill when you keep slipping. Includes listening, oral and open-ended answer practice. Cream paper look with rainbow accents.">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#FFFDF6"><meta name="color-scheme" content="light"><link rel="stylesheet" href="anywhere.css"><link rel="stylesheet" href="th-polish.css"><link rel="stylesheet" href="skills-polish.css"><link rel="stylesheet" href="redesign.css"><link rel="stylesheet" href="brand-colours.css"><link rel="stylesheet" href="th-type.css?v=20dec4"><meta name="description" content="Free skill-by-skill practice for Singapore students, P1 to JC. Maths, English, Science, Humanities and GP, with questions in PSLE and SEC style. Not affiliated with MOE or SEAB.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://the-anywhere.vercel.app/">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<!-- google-site-verification: PLACEHOLDER_REPLACE_WITH_SEARCH_CONSOLE_TOKEN (see GOOGLE-STEPS.md step 1) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TH.E Anywhere">
+<meta property="og:locale" content="en_SG">
+<meta property="og:title" content="TH.E Anywhere: PSLE & SEC practice for Singapore students">
+<meta property="og:description" content="Free skill-by-skill practice for Singapore students, P1 to JC. Pick a subject and level, practise one skill at a time, and get the full method when you slip.">
+<meta property="og:url" content="https://the-anywhere.vercel.app/">
+<meta property="og:image" content="https://the-anywhere.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TH.E Anywhere: PSLE & SEC practice for Singapore students">
+<meta name="twitter:description" content="Free skill-by-skill practice for Singapore students, P1 to JC.">
+<meta name="twitter:image" content="https://the-anywhere.vercel.app/og.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "EducationalOrganization",
+   "@id": "https://the-anywhere.vercel.app/#org",
+   "name": "Thinking Hack Education",
+   "url": "https://thinking-hack.vercel.app",
+      "areaServed": {
+    "@type": "Country",
+    "name": "Singapore"
+   },
+   "description": "Singapore tuition and exam-practice brand. Not affiliated with MOE or SEAB."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://the-anywhere.vercel.app/#website",
+   "url": "https://the-anywhere.vercel.app/",
+   "name": "TH.E Anywhere",
+   "inLanguage": "en-SG",
+   "publisher": {
+    "@id": "https://the-anywhere.vercel.app/#org"
+   },
+   "description": "Free skill-by-skill practice for Singapore students, P1 to JC."
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://the-anywhere.vercel.app/#page",
+   "url": "https://the-anywhere.vercel.app/",
+   "name": "TH.E Anywhere: PSLE & SEC practice for Singapore students",
+   "isPartOf": {
+    "@id": "https://the-anywhere.vercel.app/#website"
+   },
+   "about": [
+    "PSLE",
+    "SEC",
+    "Singapore syllabus",
+    "Maths",
+    "English",
+    "Science",
+    "Humanities",
+    "General Paper"
+   ],
+   "inLanguage": "en-SG"
+  },
+  {
+   "@type": "ItemList",
+   "name": "TH.E Anywhere courses",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "item": {
+      "@type": "Course",
+      "name": "Primary Maths practice (P1 to P6)",
+      "description": "Skill-by-skill Primary Maths practice for Singapore students, with PSLE-style questions for P5 and P6.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "item": {
+      "@type": "Course",
+      "name": "Primary English practice (P1 to P6)",
+      "description": "Skill-by-skill Primary English practice for Singapore students.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "item": {
+      "@type": "Course",
+      "name": "Primary Science practice (P1 to P6)",
+      "description": "Skill-by-skill Primary Science practice for Singapore students.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "item": {
+      "@type": "Course",
+      "name": "Secondary Maths practice (S1 to S4)",
+      "description": "Skill-by-skill Secondary Maths practice in SEC-style questions for Singapore students.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "item": {
+      "@type": "Course",
+      "name": "Secondary English and Humanities practice (S1 to S4)",
+      "description": "Skill-by-skill English, History, Geography, Literature and Social Studies practice for Singapore secondary students.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "item": {
+      "@type": "Course",
+      "name": "JC General Paper practice",
+      "description": "Skill-by-skill General Paper practice for JC students in Singapore.",
+      "provider": {
+       "@id": "https://the-anywhere.vercel.app/#org"
+      },
+      "inLanguage": "en-SG",
+      "isAccessibleForFree": true,
+      "hasCourseInstance": {
+       "@type": "CourseInstance",
+       "courseMode": "online"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is TH.E Anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "TH.E Anywhere is an online practice site for Singapore students from P1 to JC. You pick a subject and level, practise one skill at a time, and see the full method when an answer is wrong."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which syllabus does it follow?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Questions follow the published Singapore syllabuses for each level, in the format of that stage: Primary school style for P1 to P4, PSLE style for P5 and P6, Sec 1 and 2 school style, SEC style for S3 and S4, and JC GP style. TH.E Anywhere is not affiliated with MOE or SEAB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, there is a free plan with 10 questions a day per subject, a free diagnostic and a parent report. Paid plans are optional."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The free plan costs nothing. Paid plans are optional, and their current prices are listed on the Plans page inside the app."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is it different from other practice sites?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Each skill is linked to the base skills it depends on. When a student keeps slipping, the site sends them back to the base skill first. Parents get a plain-words report. It does not promise any grade."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head><body>
+<div class="th-rainbow" aria-hidden="true"></div>
+<header><a class="lk" href="https://thinking-hack-education.vercel.app/" aria-label="Thinking Hack Education, home"><img src="th-edu-lockup.svg" alt="" width="200" height="61"></a><nav><button data-v="skills" class="on">Skills</button><button data-v="diag">Diagnostic</button><button data-v="parent">Parent report</button><button data-v="tutor">Tutor</button><a href="https://thinking-hack.vercel.app/resources">Study packs</a></nav></header>
+<main id="app"></main>
+<script src="mastery.js"></script>
+<section class="seo-static card" style="max-width:920px;margin:24px auto;padding:24px" aria-labelledby="about-h">
+<h2 id="about-h">About TH.E Anywhere</h2>
+<p>TH.E Anywhere is a free online practice site for Singapore students from P1 to JC, made by Thinking Hack Education. Pick a subject and a level, practise one skill at a time, and choose Warm-up, Core, Stretch or Challenge questions.</p>
+<h3>Subjects and Levels</h3>
+<ul>
+<li>Primary (P1 to P6): Maths, English and Science</li>
+<li>Secondary (S1 to S4): Maths, English, Science and Humanities (History, Geography, Literature and Social Studies)</li>
+<li>JC: General Paper</li>
+</ul>
+<h3>Frequently Asked Questions</h3>
+<h4>What is TH.E Anywhere?</h4>
+<p>It is a skill-by-skill practice site. Every wrong answer shows the full method, and when a student keeps slipping, the site sends them back to the base skill first.</p>
+<h4>Which syllabus does it follow?</h4>
+<p>Questions follow the published Singapore syllabuses for each level: Primary school style for P1 to P4, PSLE style for P5 and P6, Sec 1 and 2 school style, SEC style for S3 and S4, and JC GP style. TH.E Anywhere is not affiliated with MOE or SEAB.</p>
+<h4>Is it free?</h4>
+<p>Yes. The free plan gives 10 questions a day per subject, a free diagnostic and a parent report. Paid plans are optional.</p>
+<h4>How much does it cost?</h4>
+<p>The free plan costs nothing. Current paid plan prices are listed on the Plans page inside the app.</p>
+<h4>How is it different?</h4>
+<p>Each skill is linked to the skills it depends on, so practice starts from where a student is weak. Parents get a plain-words report after each session. The site does not promise any grade.</p>
+</section>
+<footer class="th-footer"><div class="th-in">
+ <a class="brand" href="https://thinking-hack-education.vercel.app/"><img src="th-edu-lockup.svg" alt="Thinking Hack Education, home" height="56" width="185" loading="lazy"></a>
+ <nav aria-label="Thinking Hack sites"><a href="https://thinking-hack-education.vercel.app/">Thinking Hack Education</a><a href="https://wordwise-compass.vercel.app/">WordWise Compass</a><a href="https://bedrock-english.vercel.app/">Bedrock English</a><a href="https://thinking-hack.vercel.app/">Thinking Hack</a></nav>
+ <p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p>
+ <p class="legal">Not affiliated with MOE or SEAB</p>
+ <p class="legal fineprint">TH.E Anywhere follows the published Singapore syllabuses, P1 to JC. PSLE and SEC are referred to only to describe the level of content.</p>
+</div></footer>
+<script>
+// ---------- helpers ----------
+let R=(a,b)=>a+Math.floor(Math.random()*(b-a+1));const pick=a=>a[R(0,a.length-1)],gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const fr=(n,d)=>{const g=gcd(n,d);n/=g;d/=g;return d===1?String(n):n+'/'+d};
+const parse=s=>{s=String(s).trim().replace(/\s+/g,' ').replace(/,/g,'');let m;
+ if(m=s.match(/^(-?\d+) (\d+)\/(\d+)$/))return +m[1]+ m[2]/m[3];
+ if(m=s.match(/^(-?\d+)\/(\d+)$/))return m[1]/m[2];return s===''?NaN:Number(s)};
+const same=(a,b)=>Math.abs(parse(a)-parse(b))<1e-9;
+const CH=(()=>{try{return localStorage.getItem('thes_child')||''}catch(e){return ''}})();const kk=k=>'thes_'+(CH&&!/^(child|children|member|sid)$/.test(k)?'c'+CH+'_':'')+k;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(kk(k)))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(kk(k),JSON.stringify(v))}catch(e){}}};
+
+// ---------- pictures ----------
+const SV=(w,h,b)=>`<svg viewBox="0 0 ${w} ${h}" style="max-width:${w}px;width:100%;display:block;margin:6px 0 14px" font-family="TH Sans" font-size="14">${b}</svg>`;
+const C1='#FFD040',C2='#191A18',CL='#E3E4E1';
+function arrayPic(a,b){let o='';for(let i=0;i<a;i++)for(let j=0;j<b;j++)o+=`<circle cx="${14+j*22}" cy="${14+i*22}" r="8" fill="${C1}" stroke="${C2}"/>`;return SV(b*22+8,a*22+8,o)}
+function groupsPic(n,d){const q=Math.floor(n/d),r=n%d;let o='',x=6;for(let g=0;g<q&&g<12;g++){o+=`<rect x="${x}" y="4" width="${d*12+8}" height="30" rx="8" fill="none" stroke="${C2}"/>`;for(let k=0;k<d;k++)o+=`<circle cx="${x+10+k*12}" cy="19" r="4.5" fill="${C1}"/>`;x+=d*12+16}for(let k=0;k<r;k++)o+=`<circle cx="${x+6+k*12}" cy="19" r="4.5" fill="${C1}" stroke="${C2}" stroke-dasharray="2"/>`;return SV(Math.max(120,x+r*12+10),40,o)}
+function fracBar(n,d,y=4,w=300,lab=''){let o='';const u=w/d;for(let i=0;i<d;i++)o+=`<rect x="${4+i*u}" y="${y}" width="${u}" height="34" fill="${i<n?C1:'none'}" stroke="${C2}"/>`;return o+(lab?`<text x="${w+12}" y="${y+22}" fill="currentColor">${lab}</text>`:'')}
+const fracPic=(n,d,lab)=>SV(380,42,fracBar(n,d,4,300,lab));
+const twoFrac=(a,b,c,d)=>SV(380,86,fracBar(a,b,4,300,`${a}/${b}`)+fracBar(c,d,46,300,'?'));
+function triPic(b,h){return SV(300,190,`<polygon points="30,160 270,160 110,20" fill="${C1}33" stroke="${C2}" stroke-width="2"/><line x1="110" y1="20" x2="110" y2="160" stroke="${C2}" stroke-dasharray="5"/><rect x="110" y="148" width="12" height="12" fill="none" stroke="${C2}"/><text x="150" y="182" fill="currentColor">${b} cm</text><text x="116" y="95" fill="currentColor">${h} cm</text>`)}
+function circPic(v,isR){return SV(220,200,`<circle cx="110" cy="100" r="80" fill="${C1}33" stroke="${C2}" stroke-width="2"/><circle cx="110" cy="100" r="3" fill="${C2}"/>`+(isR?`<line x1="110" y1="100" x2="190" y2="100" stroke="${C2}" stroke-width="2"/><text x="132" y="94" fill="currentColor">${v} cm</text>`:`<line x1="30" y1="100" x2="190" y2="100" stroke="${C2}" stroke-width="2"/><text x="92" y="94" fill="currentColor">${v} cm</text>`))}
+function cuboidPic(l,w,h){return SV(300,200,`<polygon points="40,70 200,70 260,30 100,30" fill="${C1}55" stroke="${C2}"/><polygon points="200,70 260,30 260,130 200,170" fill="${C1}88" stroke="${C2}"/><rect x="40" y="70" width="160" height="100" fill="${C1}33" stroke="${C2}"/><text x="105" y="190" fill="currentColor">${l} cm</text><text x="236" y="168" fill="currentColor">${w} cm</text><text x="4" y="125" fill="currentColor">${h} cm</text>`)}
+function barModel(rows,total){let o='',y=8;rows.forEach(([lab,u,tag])=>{o+=`<text x="0" y="${y+20}" fill="currentColor">${lab}</text>`;for(let i=0;i<u;i++)o+=`<rect x="${70+i*32}" y="${y}" width="32" height="28" fill="${C1}55" stroke="${C2}"/>`;if(tag)o+=`<text x="${76+u*32}" y="${y+20}" fill="currentColor">${tag}</text>`;y+=38});if(total)o+=`<text x="70" y="${y+12}" fill="currentColor">${total}</text>`;return SV(420,y+20,o)}
+function tablePic(xs){return `<table style="border-collapse:collapse;margin:6px 0 14px;font-size:17px">${'<tr>'+xs.map((_,i)=>`<th style="border:1px solid ${CL};padding:6px 12px;background:${C1}44">${i+1}</th>`).join('')+'</tr><tr>'+xs.map(v=>`<td style="border:1px solid ${CL};padding:6px 12px;text-align:center">${v}</td>`).join('')+'</tr>'}</table>`}
+function pctPic(p){let o='';for(let i=0;i<100;i++)o+=`<rect x="${4+(i%10)*16}" y="${4+Math.floor(i/10)*16}" width="14" height="14" fill="${i<p?C1:'none'}" stroke="${C2}" stroke-width=".6"/>`;return SV(170,170,o)}
+function pvPic(v){const d=String(v).split('');const H=['M','HTh','TTh','Th','H','T','O'].slice(-d.length);return `<table style="border-collapse:collapse;margin:6px 0 14px;font-size:18px"><tr>${H.map(h=>`<th style="border:1px solid #DCD4C7;padding:6px 10px;background:#FFD04055">${h}</th>`).join('')}</tr><tr>${d.map(x=>`<td style="border:1px solid #DCD4C7;padding:6px 10px;text-align:center">${x}</td>`).join('')}</tr></table>`}
+function tilePic(a,c,b,x){let o='',X=6;const t=(n,col,lab)=>{for(let i=0;i<n;i++){o+=`<rect x="${X}" y="8" width="26" height="40" rx="4" fill="${col}" stroke="#191A18"/><text x="${X+8}" y="33" fill="#191A18">${lab}</text>`;X+=30}X+=12};t(a,'#5E96E355',x?x:'x');if(c)t(c,'#5E96E355','x');for(let i=0;i<Math.min(b,20);i++){o+=`<rect x="${X}" y="20" width="14" height="14" fill="#FFD040" stroke="#191A18"/>`;X+=17}return SV(Math.max(200,X+10),56,o)}
+function roadPic(lab){return SV(380,70,`<line x1="20" y1="40" x2="360" y2="40" stroke="${C2}" stroke-width="3"/><circle cx="20" cy="40" r="6" fill="${C1}"/><circle cx="360" cy="40" r="6" fill="${C1}"/><text x="140" y="28" fill="currentColor">${lab}</text><text x="10" y="64" fill="currentColor">A</text><text x="352" y="64" fill="currentColor">B</text>`)}
+
+// ---------- skills (MOE strands; prerequisites trace weak foundations) ----------
+const S=[
+{id:'A1',lvl:'P3',topic:'Foundations',name:'Multiplication facts (times tables)',pre:[],t:6,gen(){const a=R(2,12),b=R(2,12);return{m:{a,b},q:`${a} × ${b} = ?`,a:String(a*b),steps:[`${a} groups of ${b}.`,`${a} × ${b} = ${a*b}`]}}},
+{id:'A2',lvl:'P4',topic:'Foundations',name:'Division facts and remainders',pre:['A1'],t:10,gen(){const d=R(2,9),q=R(3,12),r=R(0,d-1),n=d*q+r;return r?{m:{n,d},q:`${n} ÷ ${d} = ? remainder ?  (type like 7 r 2)`,a:`${q} r ${r}`,chk:s=>s.replace(/\s/g,'').toLowerCase()===`${q}r${r}`,steps:[`Largest multiple of ${d} not more than ${n}: ${d} × ${q} = ${d*q}.`,`Remainder: ${n} − ${d*q} = ${r}.`,`Answer: ${q} r ${r}`]}:{m:{n,d},q:`${n} ÷ ${d} = ?`,a:String(q),steps:[`Think: ${d} × ? = ${n}.`,`${d} × ${q} = ${n}, so the answer is ${q}.`]}}},
+{id:'A4',lvl:'P4',topic:'Foundations',name:'Use equal groups to solve division word problems',pre:['A1'],t:20,gen(){const g=R(2,5),k=R(2,5),tot=g*k,nm=pick(['Hana','Ravi','Mei','Daniel','Siti']);const opts=[[g,k],[k,g],[g,k+1],[g+1,k]].filter((v,i,a)=>a.findIndex(w=>w[0]===v[0]&&w[1]===v[1])===i).slice(0,3);const sh=opts.sort(()=>Math.random()-.5);const ci=sh.findIndex(o=>o[0]===g&&o[1]===k);const col=['#5E96E3','#7BD974','#FF9C4C','#A666D8'];
+ const pic=(a,b,c)=>{let o='',x=8;for(let i=0;i<a;i++){o+=`<circle cx="${x+b*9+6}" cy="34" r="${b*9+6}" fill="none" stroke="#ccc" stroke-width="2"/>`;for(let j=0;j<b;j++)o+=`<circle cx="${x+12+j*18}" cy="34" r="7" fill="${c}"/>`;x+=b*18+20}return SV(Math.max(140,x),70,o)};
+ return{m:{g,k,tot,nm},q:`${nm} has a goal of reading ${tot} pages. Each day, ${nm} reads ${k} pages. Pick the model that matches the story.`,choices:sh.map((o,i)=>pic(o[0],o[1],col[i%4])),a:String(ci),chk:v=>v===String(ci),steps:[`${tot} pages in groups of ${k} pages a day.`,`Count the groups: ${tot} ÷ ${k} = ${g} days.`,`The right model shows ${g} groups of ${k}.`]}}},
+{id:'A3',lvl:'P4',topic:'Foundations',name:'Equivalent fractions',pre:['A1'],t:15,gen(){const d=R(2,9),n=R(1,d-1),k=R(2,6);return{m:{n,d,k},q:`${n}/${d} = ?/${d*k}`,a:String(n*k),steps:[`${d} × ${k} = ${d*k}, so multiply the top by ${k} too.`,`${n} × ${k} = ${n*k}`]}}},
+{id:'B1',lvl:'P5',topic:'Fractions',name:'Simplify fractions',pre:['A2','A3'],t:15,gen(){const d=R(3,12),n=R(1,d-1),k=R(2,6);const g=gcd(n,d);return{m:{n,d,k},q:`Simplify ${n*k}/${d*k}`,a:fr(n,d),steps:[`Find the biggest number that divides both ${n*k} and ${d*k}: it is ${k*g}.`,`${n*k} ÷ ${k*g} = ${n/g},  ${d*k} ÷ ${k*g} = ${d/g}.`,`Answer: ${fr(n,d)}`]}}},
+{id:'B2',lvl:'P5',topic:'Fractions',name:'Multiply a fraction by a fraction',pre:['A1','B1'],t:25,gen(){const a=R(1,5),b=R(a+1,9),c=R(1,5),d=R(c+1,9);return{m:{a,b,c,d},q:`${a}/${b} × ${c}/${d} = ?  (simplest form)`,a:fr(a*c,b*d),steps:[`Multiply the tops: ${a} × ${c} = ${a*c}.`,`Multiply the bottoms: ${b} × ${d} = ${b*d}.`,`Simplify ${a*c}/${b*d} = ${fr(a*c,b*d)}`]}}},
+{id:'B3',lvl:'P5',topic:'Fractions',name:'Divide a fraction by a whole number',pre:['A2','B1'],t:25,gen(){const n=R(1,8),d=R(n+1,12),w=R(2,6);return{m:{n,d,w},q:`${n}/${d} ÷ ${w} = ?  (simplest form)`,a:fr(n,d*w),steps:[`Dividing by ${w} is the same as multiplying by 1/${w}.`,`${n}/${d} × 1/${w} = ${n}/${d*w}.`,`Simplest form: ${fr(n,d*w)}`]}}},
+{id:'B4',lvl:'P5',topic:'Fractions',name:'Fraction of a quantity (word problem)',pre:['A2','A1'],t:30,gen(){const d=pick([3,4,5,6,8]),n=R(1,d-1),k=R(3,15),tot=d*k,nm=pick(['Aisha','Wei Ming','Ravi','Siti','Jun Jie']),it=pick(['stickers','marbles','stamps','beads']);return{m:{n,d,tot},q:`${nm} had ${tot} ${it}. ${nm} gave away ${n}/${d} of them. How many ${it} were given away?`,a:String(n*k),steps:[`1/${d} of ${tot} = ${tot} ÷ ${d} = ${k}.`,`${n}/${d} of ${tot} = ${n} × ${k} = ${n*k}.`]}}},
+{id:'C1',lvl:'P5',topic:'Whole numbers',name:'Multiply and divide by 10, 100, 1000',pre:['A1'],t:10,gen(){const n=R(2,999),p=pick([10,100,1000]),op=pick(['×','÷']);if(op==='×')return{m:{v:n*p,n,p,op},q:`${n} × ${p} = ?`,a:String(n*p),steps:[`× ${p} adds ${String(p).length-1} zero(s): ${n*p}.`]};const m=n*p;return{m:{v:m,n:m,p,op},q:`${m} ÷ ${p} = ?`,a:String(n),steps:[`÷ ${p} removes ${String(p).length-1} zero(s): ${n}.`]}}},
+{id:'D1',lvl:'P5',topic:'Percentage',name:'Percentage of a quantity',pre:['C1','A1'],t:25,gen(){const p=pick([10,20,25,30,40,50,75]),b=pick([40,60,80,120,200,240,360]);return{m:{p,b},q:`Find ${p}% of $${b}.`,a:String(p*b/100),steps:[`${p}% = ${p}/100.`,`${p}/100 × ${b} = ${p*b/100}.`,`Answer: $${p*b/100}`]}}},
+{id:'E1',lvl:'P5',topic:'Ratio',name:'Ratio in simplest form',pre:['A2'],t:20,gen(){const a=R(1,7),b=R(1,7),k=R(2,8);const g=gcd(a,b);return{m:{a,b,k},q:`Write ${a*k} : ${b*k} in simplest form. (type like 2:3)`,a:`${a/g}:${b/g}`,chk:s=>s.replace(/\s/g,'')===`${a/g}:${b/g}`,steps:[`Divide both by ${k*g}.`,`${a*k} ÷ ${k*g} = ${a/g},  ${b*k} ÷ ${k*g} = ${b/g}.`,`Answer: ${a/g}:${b/g}`]}}},
+{id:'F1',lvl:'P5',topic:'Average',name:'Find the average',pre:['A2'],t:30,gen(){const n=R(3,5),avg=R(10,60),xs=[];let s=0;for(let i=0;i<n-1;i++){const v=avg+R(-8,8);xs.push(v);s+=v}xs.push(avg*n-s);return{m:{xs},q:`Find the average of ${xs.join(', ')}.`,a:String(avg),steps:[`Total = ${xs.join(' + ')} = ${avg*n}.`,`Average = total ÷ number of items = ${avg*n} ÷ ${n} = ${avg}.`]}}},
+{id:'G1',lvl:'P5',topic:'Area',name:'Area of a triangle',pre:['A1','A2'],t:25,gen(){const b=R(2,16)*2,h=R(3,15);return{m:{b,h},q:`A triangle has base ${b} cm and height ${h} cm. Find its area in cm².`,a:String(b*h/2),steps:[`Area = 1/2 × base × height.`,`1/2 × ${b} × ${h} = ${b*h/2} cm².`]}}},
+{id:'H1',lvl:'P6',topic:'Algebra',name:'Simplify algebraic expressions',pre:['A1'],t:20,gen(){const a=R(2,9),b=R(1,9),c=R(1,9);return{m:{a,b,c},q:`Simplify ${a}x + ${b} + ${c}x`,a:`${a+c}x+${b}`,chk:s=>s.replace(/\s/g,'').toLowerCase()===`${a+c}x+${b}`||s.replace(/\s/g,'').toLowerCase()===`${b}+${a+c}x`,steps:[`Group the x terms: ${a}x + ${c}x = ${a+c}x.`,`Answer: ${a+c}x + ${b}`]}}},
+{id:'H2',lvl:'P6',topic:'Algebra',name:'Evaluate an expression',pre:['A1'],t:20,gen(){const a=R(2,9),b=R(1,20),x=R(2,10);return{m:{a,b,x},q:`Find the value of ${a}y + ${b} when y = ${x}.`,a:String(a*x+b),steps:[`Replace y with ${x}: ${a} × ${x} + ${b}.`,`${a*x} + ${b} = ${a*x+b}`]}}},
+{id:'J1',lvl:'P6',topic:'Circles',name:'Area of a circle (π = 3.14)',pre:['A1','C1'],t:35,gen(){const r=pick([2,3,4,5,10,20]);const A=+(3.14*r*r).toFixed(2);return{m:{r},q:`Find the area of a circle with radius ${r} cm. Take π = 3.14.`,a:String(A),steps:[`Area = π × r × r.`,`3.14 × ${r} × ${r} = ${A} cm²`]}}},
+{id:'J2',lvl:'P6',topic:'Circles',name:'Circumference of a circle (π = 3.14)',pre:['A1','C1'],t:30,gen(){const d=pick([4,6,10,20,30,50]);const C=+(3.14*d).toFixed(2);return{m:{d},q:`A circle has diameter ${d} cm. Find its circumference. Take π = 3.14.`,a:String(C),steps:[`Circumference = π × diameter.`,`3.14 × ${d} = ${C} cm`]}}},
+{id:'K1',lvl:'P6',topic:'Speed',name:'Speed, distance and time',pre:['A2'],t:35,gen(){const sp=pick([40,50,60,72,80,90]),h=R(2,5);const m=pick(['d','s','t']);if(m==='d')return{m:{sp,h,mode:'d'},q:`A car travels at ${sp} km/h for ${h} h. How far does it travel (km)?`,a:String(sp*h),steps:[`Distance = speed × time.`,`${sp} × ${h} = ${sp*h} km`]};if(m==='s')return{m:{sp,h,mode:'s'},q:`A van travels ${sp*h} km in ${h} h. Find its speed (km/h).`,a:String(sp),steps:[`Speed = distance ÷ time.`,`${sp*h} ÷ ${h} = ${sp} km/h`]};return{m:{sp,h,mode:'t'},q:`A bus travels ${sp*h} km at ${sp} km/h. How many hours does it take?`,a:String(h),steps:[`Time = distance ÷ speed.`,`${sp*h} ÷ ${sp} = ${h} h`]}}},
+{id:'L1',lvl:'P6',topic:'Ratio',name:'Share a total in a given ratio',pre:['E1','A2'],t:40,gen(){const a=R(1,6),b=R(1,6),u=R(3,15),nm=pick(['Hana','Daniel','Priya','Ahmad']),nm2=pick(['Ben','Mei','Farid','Chloe']);return{m:{a,b,u,nm,nm2},q:`${nm} and ${nm2} share $${(a+b)*u} in the ratio ${a} : ${b}. How much does ${nm} get?`,a:String(a*u),steps:[`Total units = ${a} + ${b} = ${a+b}.`,`1 unit = ${(a+b)*u} ÷ ${a+b} = ${u}.`,`${nm}: ${a} × ${u} = $${a*u}`]}}},
+{id:'M1',lvl:'P6',topic:'Percentage',name:'Percentage increase and decrease',pre:['D1'],t:40,gen(){const b=pick([40,50,80,120,200,250]),p=pick([10,20,25,50]),up=Math.random()<.5;const n=up?b+b*p/100:b-b*p/100;return{m:{b,up,p},q:`A bag cost $${b}. Its price ${up?'went up':'was cut'} by ${p}%. What is the new price?`,a:String(n),steps:[`${p}% of ${b} = ${b*p/100}.`,`${b} ${up?'+':'−'} ${b*p/100} = $${n}`]}}},
+{id:'N1',lvl:'P6',topic:'Volume',name:'Volume of a cuboid',pre:['A1'],t:25,gen(){const l=R(2,12),w=R(2,10),h=R(2,10);return{m:{l,w,h},q:`A cuboid is ${l} cm long, ${w} cm wide and ${h} cm high. Find its volume in cm³.`,a:String(l*w*h),steps:[`Volume = length × breadth × height.`,`${l} × ${w} × ${h} = ${l*w*h} cm³`]}}},
+];
+</script>
+<script src="skills-extra.js"></script>
+<script src="curriculum/maths-sec.js"></script><script src="curriculum/science.js"></script><script src="curriculum/english.js"></script><script src="curriculum/humanities.js"></script><script src="curriculum/bank-fix.js"></script><script src="curriculum/bank-fix2.js"></script><script src="curriculum/bank.js"></script><script src="curriculum/english-sec.js"></script><script src="curriculum/science-sec.js"></script><script src="curriculum/english-sec34.js"></script><script src="curriculum/maths-upper.js"></script><script src="curriculum/physics.js"></script><script src="curriculum/chemistry.js"></script><script src="curriculum/biology.js"></script><script src="curriculum/geography.js"></script><script src="curriculum/history-lit.js"></script><script src="curriculum/gp.js"></script><script src="curriculum/science-ready.js"></script><script src="curriculum/english-pri.js"></script><script src="curriculum/geo-lit-more.js"></script><script src="curriculum/ss-s4.js"></script><script src="curriculum/history-lower.js"></script><script src="panels.js"></script><script src="vis.js"></script>
+<script src="curriculum/syllabus-gap.js"></script><script src="curriculum/gap-maths.js"></script><script src="curriculum/gap-additional-maths.js"></script><script src="curriculum/gap-science.js"></script><script src="curriculum/gap-english.js"></script><script src="curriculum/gap-humanities.js"></script><script src="visuals.js"></script>
+<script>
+// every question gets a picture built from its own numbers (visuals.js), plus one picture per worked step
+// curriculum skills (Sec Maths, Science, English, Humanities) keep their own picture; any without one gets a picture panel (panels.js)
+S.forEach(s=>{s.subj=s.subj||'Maths';const g0=s.gen;s.gen=function(){const g=g0.call(this);g.N=g.steps.length;const id=s.id,hasV=!!VIS[id];g.viz=st=>{try{return hasV?VIS[id](g.m,g,st,g.N):''}catch(e){console.warn(id,e);return ''}};g.pic=g.visual=hasV?g.viz(0):(g.pic||(window.PANEL?PANEL(s,g):''));if(/\//.test(g.a)&&!g.choices&&(!/^X/.test(id)||(!g.chk&&/^-?\d+\/\d+$/.test(g.a))))g.frac=true;return g}});
+
+const byId=Object.fromEntries(S.map(s=>[s.id,s]));
+// ---------- Mastery score + target time (rules live in mastery.js) ----------
+let P=store.get('prog',{}),name=store.get('name','');
+const prog=id=>P[id]||(P[id]={s:0,n:0,c:0,ms:0,streak:0,miss:0,best:0});
+const scoreAfter=(p,ok,tier)=>THEMastery.scoreAfter(p,ok,tier);
+Object.keys(P).forEach(k=>{if(P[k]&&typeof P[k]==='object'&&P[k].s>=100)THEMastery.migrate(P[k])});
+const status=p=>p.s>=100&&p.mAt&&!p.lost?'Mastered':p.s>=90?'Nearly mastered':p.s>=80?'Proficient':p.n?'Practising':'New';
+// ---------- views ----------
+const app=document.getElementById('app');let view='skills',lvl=store.get('lvl','P5');
+document.querySelectorAll('header button').forEach(b=>b.onclick=()=>{view=b.dataset.v;document.querySelectorAll('header button').forEach(x=>x.classList.toggle('on',x===b));render()});
+function render(){({skills,diag,parent,tutor})[view]()}
+function skills(){const rec=nextUp(),L=S.filter(s=>s.lvl===lvl);let h=`<div class="row" style="margin:0">${['P1','P2','P3','P4','P5','P6'].map(x=>`<button class="btn ${x===lvl?'gold':'ghost'}" style="padding:7px 14px" onclick="lvl='${x}';store.set('lvl',lvl);render()">${x} Maths</button>`).join('')}</div><h1>${lvl} Maths</h1><p class="mute">${L.length} skills, matched to the MOE syllabus. Reach 80 for proficient. Mastery (100) is earned over time: steady 80%+ accuracy on Core-or-harder questions across at least 2 days.</p>`+homework();
+ if(rec)h+=`<div class="card"><b>Ready for next:</b> ${rec.id} ${rec.name} <button class="btn gold" style="float:right;padding:8px 14px" onclick="practise('${rec.id}')">Practise</button><div class="mute">${rec.why}</div></div>`;
+ const topics=[...new Set(L.map(s=>s.topic))];
+ topics.forEach(t=>{h+=`<h2>${t}</h2><div class="card" style="padding:6px">`;L.filter(s=>s.topic===t).forEach(s=>{const p=prog(s.id);const c=p.s>=100?'m':p.s>=80?'p':'';h+=`<div class="skill" onclick="practise('${s.id}')"><span class="code">${s.id}</span><span class="sname">${s.name} ${s.lvl!==lvl?`<span class="mute">(${s.lvl})</span>`:''}</span><span class="pill ${c}">${p.n?p.s:'—'}</span></div>`});h+='</div>'});
+ app.innerHTML=h}
+// ---------- base-skill loop ----------
+// A skill is "slipping" when it has 2+ misses in the last 6 answers (or 3+ misses overall) and a score under 70.
+const DAYMS=864e5;
+const recentMiss=(p,k=6)=>(p.r||[]).slice(-k).filter(x=>!x).length;
+const slipping=p=>p.n>=2&&p.s<70&&(recentMiss(p)>=2||p.miss>=3);
+// weakest prerequisite, even if it was never practised: evidence first, otherwise a 3-question probe. Goes at most 2 levels down.
+function weakPre(id,depth=0,seen=new Set()){const s=byId[id];if(!s||!s.pre||!s.pre.length||depth>=2)return null;seen.add(id);
+ const c=s.pre.filter(q=>byId[q]&&!seen.has(q)).map(q=>({id:q,p:prog(q)}));
+ const weak=c.filter(x=>(x.p.n&&x.p.s<80&&x.p.miss>=1)||P['diag_'+x.id]===false).sort((a,b)=>a.p.s-b.p.s)[0];
+ if(weak)return weakPre(weak.id,depth+1,seen)||{id:weak.id,probe:false};
+ const pr=P.probed||{};const un=c.filter(x=>x.p.s<80&&!(pr[id+'>'+x.id]&&Date.now()-pr[id+'>'+x.id]<3*DAYMS)).sort((a,b)=>a.p.s-b.p.s)[0];
+ return un?{id:un.id,probe:true}:null}
+function rootWeak(id){const r=weakPre(id);return r&&r.id}
+let PROBE=null;
+function startProbe(from,pre){PROBE={from,pre,n:0,ok:0};P.probed=P.probed||{};P.probed[from+'>'+pre]=Date.now();store.set('prog',P);practise(pre)}
+function nextUp(){const tried=S.filter(s=>prog(s.id).n);
+ for(const s of tried){const p=prog(s.id);if(slipping(p)){const w=weakPre(s.id);if(w)return{...byId[w.id],from:s.id,probe:w.probe,why:w.probe?`${s.name} keeps slipping. Let us check the base skill first with 3 quick questions, then go back.`:`${s.name} keeps slipping because ${byId[w.id].name.toLowerCase()} is not solid yet. Fix this first, then go back.`}}}
+ for(const s of tried){if(slipping(prog(s.id)))return{...s,why:'You have worked on the base skill. Now go back to '+s.name+' and try again.'}}
+ const weak=Object.keys(P).filter(k=>k.startsWith('diag_')&&P[k]===false).map(k=>k.slice(5));if(weak.length){const w=weak.find(id=>byId[id]&&prog(id).s<80);if(w)return{...byId[w],why:'From your first session: start here.'}}
+ const s=S.find(s=>s.lvl===lvl&&prog(s.id).s<80);if(s)return{...s,why:'Next skill at your level.'};
+ // stretch path: every skill at this level is proficient, so move up (same subject) or stretch on a mastered skill
+ const g=x=>{try{return subjGroup(x)}catch(e){return 'Maths'}},LV=['P1','P2','P3','P4','P5','P6','S1','S2','S3','S4','JC'],cur0=S.find(x=>x.lvl===lvl);
+ const grp0=cur0?g(cur0):'Maths',nl=LV.slice(LV.indexOf(lvl)+1).find(l=>S.some(x=>x.lvl===l&&g(x)===grp0&&prog(x.id).s<80));
+ if(nl){const n=S.find(x=>x.lvl===nl&&g(x)===grp0&&prog(x.id).s<80);return{...n,why:`You have cleared every ${lvl} skill. Moving up to ${nl}.`}}
+ const m=S.filter(x=>prog(x.id).s>=80).sort((a,b)=>prog(a.id).s-prog(b.id).s)[0];return m?{...m,why:'Everything is proficient. Try the Challenge tier on this one.',tier:4}:null}
+// ---------- practice ----------
+let cur,q,t0,timer;
+function practise(id){cur=byId[id];view='prac';newQ()}
+function gauge(s){const L=188.5;return `<svg class="gauge" viewBox="0 0 150 96" aria-label="Mastery score ${s} out of 100"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#3ECECE"/><stop offset=".35" stop-color="#7BD974"/><stop offset=".65" stop-color="#FFD040"/><stop offset=".85" stop-color="#FF9C4C"/><stop offset="1" stop-color="#D94EAD"/></linearGradient></defs><path class="trk" d="M15,85 A60,60 0 0 1 135,85"/><path class="fil" id="gfil" d="M15,85 A60,60 0 0 1 135,85" stroke-dasharray="${L}" stroke-dashoffset="${L*(1-s/100)}"/><text x="75" y="82" text-anchor="middle" id="ss">${s}</text></svg>`}
+function setGauge(s){const f=document.getElementById('gfil'),t=document.getElementById('ss');if(f)f.style.strokeDashoffset=188.5*(1-s/100);if(t){const from=+t.textContent;const t0=performance.now();const step=n=>{const k=Math.min(1,(n-t0)/600);t.textContent=Math.round(from+(s-from)*k);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}}
+function newQ(){const tr=window.tierFor?tierFor(cur):2;q=cur.gen(tr);q.tier=q.tier||tr;t0=Date.now();const p=prog(cur.id);
+ app.innerHTML=`<div class="crumb"><button class="btn ghost" style="min-height:44px;padding:0 16px" onclick="go('home')">← Skills</button><span class="lv">${cur.lvl}</span>${cur.topic} <b>· ${cur.id}</b></div>
+ <div class="prac"><section class="qcard" id="qc"><div class="qtop"><div class="skname">${cur.name}</div><button class="btn learn" style="min-height:44px;padding:0 16px" onclick="learn('${cur.id}')">▶ Learn this skill</button></div>
+ <div class="q">${q.q}</div>${q.pic?`<div class="vizbox">${q.pic}</div>`:''}<form class="answer" onsubmit="submitA(event)">${q.fr?FR.input(q):q.choices?choiceIn(q.choices):q.frac?fracIn():`<input class="ans" id="a" autocomplete="off" enterkeyhint="done" aria-label="Your answer">`} <button class="btn go">Submit</button></form><div id="fb" aria-live="polite"></div></section>
+ <aside class="side"><div class="stat s1"><div class="lab">Questions answered</div><div class="val" id="qa">${p.n}</div></div><div class="stat s2"><div class="lab">Time elapsed</div><div class="val" id="tm">0:00</div><div class="sub">Target ${cur.t}s each</div></div>
+ <div class="stat s3 ${p.s>=90?'cz':''}"><div class="lab">Mastery score</div>${gauge(p.s)}<div class="sub">${status(p)} · out of 100</div></div></aside></div>`;
+ clearInterval(timer);timer=setInterval(()=>{const e=Math.floor((Date.now()-t0)/1000),el=document.getElementById('tm');if(el)el.textContent=Math.floor(e/60)+':'+String(e%60).padStart(2,'0');else clearInterval(timer)},500);
+ if(matchMedia('(pointer:fine)').matches)setTimeout(()=>document.getElementById('a')?.focus(),50)}
+function choiceIn(c){return `<div class="choices" role="radiogroup">${c.map((h,i)=>`<div class="choice${/^\s*</.test(h)?'':' txt'}" role="radio" tabindex="0" aria-label="Choice ${i+1}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" onclick="document.querySelectorAll('.choice').forEach(x=>x.classList.remove('sel'));this.classList.add('sel');document.getElementById('a').value='${i}'">${h}</div>`).join('')}</div><input type="hidden" id="a">`}
+function fracIn(){return `<span class="frac-in"><input class="ans" id="fn" inputmode="numeric" aria-label="Numerator"><span></span><input class="ans" id="fd" inputmode="numeric" aria-label="Denominator"></span><input type="hidden" id="a"><span class="mute" style="max-width:160px">Whole number? Leave the bottom box empty.</span>`}
+function readA(){const fn=document.getElementById('fn');if(fn){const n=fn.value.trim(),d=document.getElementById('fd').value.trim();return n&&d?`${n}/${d}`:(n&&!d?n:'')}return document.getElementById('a').value}
+// worked solution: every step has its own picture built from the same numbers
+function workedSteps(e){return `<ol class="stepl">${e.steps.map((x,i)=>{const v=e.viz?e.viz(i+1):'';return `<li style="animation-delay:${i*.12}s"><div class="txt">${x}</div>${v?`<div class="vizbox" style="margin:8px 0 0">${v}</div>`:''}</li>`}).join('')}</ol>`}
+function exampleOf(s){const e=s.gen();return `<div class="q">${e.q}</div>${e.pic?`<div class="vizbox">${e.pic}</div>`:''}${workedSteps(e)}<p>Answer: <b>${e.choices?'choice '+(+e.a+1):e.a}</b></p>`}
+function confetti(el){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=(el||document.body).getBoundingClientRect(),C=['#FFD040','#FF9C4C','#D94EAD','#D94EAD','#A666D8','#5E96E3','#3ECECE','#7BD974'];for(let i=0;i<26;i++){const d=document.createElement('i');d.className='confetti';d.style.left=(r.left+r.width/2)+'px';d.style.top=(r.top+20)+'px';d.style.background=C[i%8];d.style.setProperty('--dx',(Math.random()*360-180)+'px');d.style.setProperty('--dy',(Math.random()*-220+40)+'px');document.body.appendChild(d);setTimeout(()=>d.remove(),1200)}}
+function submitA(ev){ev.preventDefault();const v=readA();if(!v.trim()){document.querySelector('.answer')?.classList.add('shake');setTimeout(()=>document.querySelector('.answer')?.classList.remove('shake'),400);return}clearInterval(timer);
+ if(q.fr)return FR.submit(q,v);
+ const ok=q.chk?q.chk(v):q.frac?(same(v,q.a)&&v.replace(/\s/g,'')===q.a):same(v,q.a);settle(ok,v)}
+// record one answer (also used by open-ended answers after the student's self-mark) and show feedback
+function settle(ok,v,extra){const secs=(Date.now()-t0)/1000,p=prog(cur.id),tier=q.tier||2;
+ p.n++;p.ms+=secs;if(ok){p.c++;p.streak++}else{p.streak=0;p.miss++}
+ p.r=(p.r||[]);p.r.push(ok?1:0);if(p.r.length>20)p.r.shift();
+ const was=p.s,res=THEMastery.answer(p,ok,secs,tier,{t:cur.t,binary:!!(q.choices&&q.choices.length===2)});const ns=res.ns;
+ p.s=ns;p.best=Math.max(p.best,ns);store.set('prog',P);try{qa.textContent=p.n;setGauge(ns)}catch(e){}
+ const slow=res.note||'';
+ const fb=document.getElementById('fb');const fm=document.querySelector('form.answer');if(fm)fm.style.display='none';
+ if(ok){fb.innerHTML=`<div class="fb ok"><div class="head"><span class="ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>${pick(['Excellent!','Great job!','You got it!','Brilliant!','Spot on!'])} <span class="plus">+${ns-was}</span></div>${extra||''}${slow?`<p>${slow}</p>`:''}</div><div class="row"><button class="btn go" id="nx" onclick="newQ()">Next question →</button></div>`;confetti(document.getElementById('qc'));setTimeout(()=>document.getElementById('nx')?.focus(),60)}
+ else{const r=slipping(p)?weakPre(cur.id):null;document.getElementById('qc')?.classList.add('shake');
+  const yours=q.fr?'':(q.choices?`<div class="choice" style="min-height:0;max-width:200px">${q.choices[+v]||''}</div>`:`<span style="font:700 20px var(--body)">${v}</span>`),right=q.fr?'':(q.choices?`<div class="choice sel" style="min-height:0;max-width:200px">${q.choices[+q.a]}</div>`:`<span style="font:700 20px var(--body)">${q.a}</span>`);
+  fb.innerHTML=`<div class="fb bad"><div class="head"><span class="ic">!</span>Not quite. Let's work it out together.</div>${q.fr?'':`<div class="yourans"><div><b>You answered</b>${yours}</div><div class="right"><b>${q.choices?'The correct answer is:':'Correct answer'}</b>${right}</div></div>`}${extra||''}
+  <div class="explain"><h3>Explanation: The Full Method</h3>${workedSteps(q)}</div>${res.note&&res.recap?`<p>${res.note}</p>`:''}${r?`<p><b>Tip:</b> this keeps slipping, so let us look underneath it. <b>${byId[r.id].name}</b> ${r.probe?'may need a quick check':'needs work'}. <a href="#" onclick="${r.probe?`startProbe('${cur.id}','${r.id}')`:`practise('${r.id}')`};return false">${r.probe?'Check':'Go to'} ${r.id} first →</a></p>`:''}</div><div class="row"><button class="btn" id="nx" onclick="newQ()">Got it</button></div>`}
+ if(res.recap==='pass'&&ok)fb.querySelector('.fb')?.insertAdjacentHTML('beforeend',`<p>${res.note}</p>`);
+ if(PROBE&&PROBE.pre===cur.id){PROBE.n++;if(ok)PROBE.ok++;let ph='';
+  if(PROBE.n>=3){const good=PROBE.ok>=2,fr0=PROBE.from,pr0=PROBE.pre;if(!good)P['diag_'+pr0]=false;else delete P['diag_'+pr0];store.set('prog',P);PROBE=null;
+   ph=`<div class="card" style="margin-top:10px;border:2px solid #7BD974"><b>Base-skill check: ${good?'looks solid':'found the gap'}.</b><p class="mute">${good?`The base skill is fine, so the slip is in ${byId[fr0].name} itself.`:`${byId[pr0].name} needs more practice first.`}</p><div class="row"><button class="btn gold" style="min-height:44px" onclick="practise('${good?fr0:pr0}')">${good?'Back to '+byId[fr0].name:'Keep practising '+byId[pr0].name}</button></div></div>`}
+  else ph=`<p class="mute">Base-skill check: question ${PROBE.n} of 3.</p>`;fb.insertAdjacentHTML('beforeend',ph)}
+ try{if(window.afterRecord)afterRecord()}catch(e){}
+ if(res.mastered)cert(cur.name)}
+// ---------- certificate ----------
+const escH=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+function cert(what){name=name||CH||'Student';
+ const d=new Date().toLocaleDateString('en-SG',{day:'numeric',month:'long',year:'numeric'});const txt=`Mastered "${what}" on TH.E Anywhere! Free English Compass for your child: thinking-hack.vercel.app`;
+ const m=document.createElement('div');m.className='modal';m.innerHTML=`<div class="cert"><div class="lk" style="margin:0 auto 6px"><img src="th-edu-lockup.svg" alt="Thinking Hack Education" width="200" height="61"></div><h2>Certificate of Mastery</h2><div>This certifies that</div><div class="nm" contenteditable="true" role="textbox" aria-label="Name on the certificate. Tap to edit." onblur="name=this.textContent.trim()||'Student';store.set('name',name)">${escH(name)}</div><div>has mastered</div><h3>${what}</h3><div class="mute" style="color:#555">Mastery score 100 · ${d}</div>
+ <div class="row" style="justify-content:center"><button class="btn gold" onclick="window.print()">Download / print</button><a class="btn" style="text-decoration:none" target="_blank" href="https://wa.me/?text=${encodeURIComponent(txt)}">Share on WhatsApp</a><button class="btn ghost" style="color:#191A18" onclick="this.closest('.modal').remove()">Close</button></div></div>`;document.body.appendChild(m)}
+// ---------- diagnostic: test P5 skills, trace failures down prerequisites ----------
+let D;
+function diag(){app.innerHTML=`<h1>P5 Maths Diagnostic</h1><p class="mute">About 10 minutes. When a skill is shaky, it checks the skills underneath to find where to start. Fixed questions, no hints.</p><div class="card"><button class="btn gold" onclick="startDiag()">Start diagnostic</button></div>`}
+function startDiag(){D={queue:S.filter(s=>s.lvl==='P5').map(s=>s.id),res:{},i:0,cur:null,right:0,asked:0};nextDiag()}
+function nextDiag(){if(D.cur&&D.asked<2){showDiagQ();return}
+ if(D.cur){const pass=D.right===2;D.res[D.cur]=pass;if(!pass)byId[D.cur].pre.forEach(p=>{if(!(p in D.res)&&!D.queue.includes(p))D.queue.push(p)})}
+ if(!D.queue.length)return endDiag();D.cur=D.queue.shift();D.right=0;D.asked=0;showDiagQ()}
+function showDiagQ(){D.q=byId[D.cur].gen();const done=Object.keys(D.res).length;
+ app.innerHTML=`<h1>Diagnostic</h1><div class="bar" style="margin:8px 0 16px"><i style="width:${Math.min(95,done*7)}%"></i></div><div class="qcard"><div class="q">${D.q.q}</div>${D.q.pic?`<div class="vizbox">${D.q.pic}</div>`:""}<form class="answer" onsubmit="ansDiag(event)">${D.q.choices?choiceIn(D.q.choices):D.q.frac?fracIn():`<input class="ans" id="a" autocomplete="off" autofocus>`} <button class="btn go">Next</button></form><p class="mute">Not sure? Make your best try.</p></div>`;setTimeout(()=>document.getElementById('a')?.focus(),50)}
+function ansDiag(e){e.preventDefault();const v=readA();const ok=D.q.chk?D.q.chk(v):same(v,D.q.a);D.asked++;if(ok)D.right++;if(!ok&&D.asked===1){D.asked=2}nextDiag()}
+function endDiag(){Object.entries(D.res).forEach(([k,v])=>P['diag_'+k]=v);P.diag_date=Date.now();store.set('prog',P);view='parent';document.querySelectorAll('header button').forEach(x=>x.classList.toggle('on',x.dataset.v==='parent'));render()}
+// ---------- parent report ----------
+function parent(){const ds=Object.keys(P).filter(k=>k.startsWith('diag_')&&k!=='diag_date');
+ const strong=ds.filter(k=>P[k]===true).map(k=>byId[k.slice(5)]),weak=ds.filter(k=>P[k]===false).map(k=>byId[k.slice(5)]);
+ const roots=weak.filter(w=>!w.pre.some(p=>P['diag_'+p]===false));
+ const prac=S.map(s=>({s,p:prog(s.id)})).filter(x=>x.p.n);const mins=Math.round(prac.reduce((a,x)=>a+x.p.ms,0)/60),mastered=prac.filter(x=>x.p.s>=100),prof=prac.filter(x=>x.p.s>=80);
+ const trouble=prac.filter(x=>x.p.miss>=3&&x.p.s<70);
+ let h=`<h1>Parent Report</h1><p class="mute">${name||'Your child'} · ${store.get('diaglbl','P5 Maths')} · ${new Date().toLocaleDateString('en-SG')}</p>`;
+ if(!ds.length&&!prac.length){app.innerHTML=h+`<div class="empty"><h3>No Results Yet</h3><p>Take the ten-question first session and this page fills with a plain-words report a parent can read.</p><button class="btn gold" onclick="document.querySelector('[data-v=diag]').click()">Take the free diagnostic</button></div>`;return}
+ if(ds.length)h+=`<div class="card"><h3 style="margin-top:0">Diagnostic</h3>${strong.length?`<p><b>Secure:</b> ${strong.map(s=>s.name).join(', ')}</p>`:''}${weak.length?`<p><b>Needs work:</b> ${weak.map(s=>s.name).join(', ')}</p>`:''}${roots.length?`<p><span class="tag">Start here</span> <b>${roots.map(s=>s.name).join(', ')}</b><br><span class="mute">These are the root gaps. The skills above them depend on these, so fixing them first makes the rest click.</span></p>`:''}</div>`;
+ if(prac.length)h+=`<div class="card"><h3 style="margin-top:0">Practice</h3><p>${mins} min practised · ${prac.reduce((a,x)=>a+x.p.n,0)} questions · ${prof.length} skills proficient · ${mastered.length} mastered</p>${trouble.length?`<p><b>Trouble spots:</b> ${trouble.map(x=>x.s.name).join(', ')}</p>`:''}</div>`;
+ const msg=`TH.E Anywhere report for ${name||'my child'} (${store.get('diaglbl','P5 Maths')})\n`+(roots.length?`Start here: ${roots.map(s=>s.name).join(', ')}\n`:'')+(prac.length?`Practised ${mins} min, ${mastered.length} skills mastered\n`:'')+`Free English Compass: thinking-hack.vercel.app`;
+ h+=`<div class="row"><a class="btn gold" style="text-decoration:none" target="_blank" href="https://wa.me/?text=${encodeURIComponent(msg)}">Send to WhatsApp</a><button class="btn ghost" onclick="view='skills';document.querySelector('[data-v=skills]').click()">Go to skills</button></div>
+ <div class="card"><b>Want a specialist to guide this?</b><p class="mute">A TH.E Exam Preparation Specialist reads this report, sets weekly skills and checks in monthly.</p><a class="btn" style="text-decoration:none" href="https://thinking-hack.vercel.app">Book a free trial</a></div>`;
+ app.innerHTML=h}
+// ---------- tutor: assign skills by link; homework card; send results to tutor ----------
+const qs=new URLSearchParams(location.search);if(qs.get('hw')){store.set('hw',{ids:qs.get('hw').split(','),from:qs.get('from')||'Your tutor',goal:+(qs.get('goal')||80),to:qs.get('wa')||''})}
+function homework(){const hw=store.get('hw',null);if(!hw)return '';const items=hw.ids.filter(i=>byId[i]).map(i=>{const p=prog(i);return `<div class="skill" onclick="practise('${i}')"><span class="code">${i}</span><span class="sname">${byId[i].name}</span><span class="pill ${p.s>=hw.goal?'p':''}">${p.n?p.s:'—'} / ${hw.goal}</span></div>`}).join('');
+ const done=hw.ids.filter(i=>prog(i).s>=hw.goal).length;const msg=`Homework update from ${name||'student'}: ${hw.ids.map(i=>`${i} ${byId[i]?.name}: ${prog(i).s}`).join('; ')}`;
+ return `<div class="card" style="border-color:var(--gold)"><b>Homework from ${hw.from}</b> <span class="mute">· ${done}/${hw.ids.length} done · goal ${hw.goal}</span>${items}<div class="row"><a class="btn" style="text-decoration:none;padding:8px 14px" target="_blank" href="https://wa.me/${hw.to}?text=${encodeURIComponent(msg)}">Send progress to tutor</a></div></div>`}
+function tutor(){app.innerHTML=`<h1>Tutor: Set Homework</h1><p class="mute">Tick skills, set the goal, then send the link to your student or parent on WhatsApp. Their homework appears at the top of their skills page.</p>
+ <div class="card"><label>Your name <input id="tf" class="ans" style="width:220px;font-size:16px" value="${store.get('tname','')}" placeholder="e.g. TH.E Specialist"></label><br><br>
+ <label>Your WhatsApp (with 65) <input id="tw" class="ans" style="width:220px;font-size:16px" value="${store.get('twa','')}" placeholder="6591234567"></label><br><br>
+ <label>Goal <select id="tg" class="ans" style="width:120px;font-size:16px"><option>80</option><option>90</option><option>100</option></select></label></div>
+ <div class="card" style="padding:6px">${S.map(s=>`<label class="skill"><input type="checkbox" value="${s.id}"> <span class="code">${s.id}</span><span class="sname">${s.name} <span class="mute">(${s.lvl})</span></span></label>`).join('')}</div>
+ <button class="btn gold" onclick="mkLink()">Make homework link</button><div id="lk"></div>`}
+function mkLink(){const ids=[...document.querySelectorAll('input[type=checkbox]:checked')].map(x=>x.value);if(!ids.length)return alert('Tick at least one skill');const f=tf.value.trim()||'Your tutor',w=tw.value.replace(/\D/g,'');store.set('tname',f);store.set('twa',w);
+ const u=location.origin+location.pathname+'?hw='+ids.join(',')+'&goal='+tg.value+'&from='+encodeURIComponent(f)+(w?'&wa='+w:'');const msg=`Your TH.E Anywhere homework (goal ${tg.value}): ${u}`;
+ lk.innerHTML=`<div class="card"><input class="ans" style="width:100%;font-size:14px" value="${u}" onclick="this.select()"><div class="row"><a class="btn" style="text-decoration:none" target="_blank" href="https://wa.me/?text=${encodeURIComponent(msg)}">Send on WhatsApp</a></div></div>`}
+render();
+</script><script src="features.js"></script><script src="explainer.js"></script><script src="subjects.js"></script><script src="features2.js"></script><script src="pedagogy.js"></script><script src="tutor.js"></script><script src="fr.js"></script><script src="fr-data.js"></script><script src="fr-data2a.js"></script><script src="fr-data2b.js"></script><script src="fr-data2c.js"></script><script src="fr-data2d.js"></script><script src="fr-data2e.js"></script><script src="fixes.js"></script><script src="skills-polish.js"></script><script src="redesign.js"></script><script src="pay.js"></script>
+<script src="th-motion.js" defer></script>
+</body></html>
