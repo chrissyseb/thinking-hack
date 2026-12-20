@@ -1,15 +1,8 @@
-/* TH.E type (20 Dec 2026): same as TH.E Anywhere — Cormorant Garamond headings, Plus Jakarta Sans body. Family names kept so existing references work. */
-@font-face{font-family:"TH Serif";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:100 650;font-style:normal;font-display:swap}
-@font-face{font-family:"TH Serif";src:url(fonts/cormorant-garamond-latin-700-normal.woff2) format("woff2");font-weight:651 900;font-style:normal;font-display:swap}
-@font-face{font-family:"TH Serif";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
-@font-face{font-family:"TH Sans";src:url(fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2");font-weight:100 500;font-style:normal;font-display:swap}
-@font-face{font-family:"TH Sans";src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2");font-weight:501 650;font-style:normal;font-display:swap}
-@font-face{font-family:"TH Sans";src:url(fonts/plus-jakarta-sans-latin-700-normal.woff2) format("woff2");font-weight:651 750;font-style:normal;font-display:swap}
-@font-face{font-family:"TH Sans";src:url(fonts/plus-jakarta-sans-latin-800-normal.woff2) format("woff2");font-weight:751 900;font-style:normal;font-display:swap}
-@font-face{font-family:"Inter Tight";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Inter";src:url(fonts/plus-jakarta-sans-latin-400-normal.woff2) format("woff2");font-weight:100 500;font-display:swap}
-@font-face{font-family:"Inter";src:url(fonts/plus-jakarta-sans-latin-600-normal.woff2) format("woff2");font-weight:501 900;font-display:swap}
 /* TH.E shared type system (Dec 2026) — same as EssayLab: Inter Tight (headings), Inter (body), Caveat (handwritten accents). Self-hosted. Family names kept (TH Serif = headings) so existing references work. */
+@font-face{font-family:"TH Serif";src:url(fonts/inter-tight-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"TH Serif";src:url(fonts/inter-tight-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"TH Sans";src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"TH Sans";src:url(fonts/inter-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
 @font-face{font-family:"TH Hand";src:url(fonts/caveat-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"TH Hand";src:url(fonts/caveat-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 :root{--th-serif:"TH Serif","Inter Tight","Segoe UI",system-ui,sans-serif;--th-sans:"TH Sans","Inter","Segoe UI",system-ui,-apple-system,sans-serif;--th-hand:"TH Hand","Caveat",cursive;
@@ -52,5 +45,3 @@ html body .ft img[src*="lockup"]{height:60px!important;width:auto!important}
 /* the EDUCATION line is small inside the lockup: a little taller so it stays readable */
 html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img[src*="edu-lockup"]{height:64px!important}
 @media(max-width:760px){html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img[src*="edu-lockup"]{height:52px!important}}
-
-html body :is(h1,h2,h3):not(#_){font-weight:600;letter-spacing:-.01em}
