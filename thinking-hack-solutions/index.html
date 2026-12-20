@@ -162,7 +162,7 @@ f.addEventListener('submit',e=>{e.preventDefault();
  if(!n||!d){err.hidden=false;err.textContent='Please add your name and a few lines about your idea.';return}
  err.hidden=true;
  const msg='Hi Thinking Hack Solutions, I\'m '+n+'. I need: '+t+'. My idea: '+d;
- const a=document.createElement('a');a.className='btn';a.href='/api/whatsapp'+encodeURIComponent(msg);a.textContent='Open WhatsApp and send';
+ const a=document.createElement('a');a.className='btn';a.href='https://wa.me/6590030002?text='+encodeURIComponent(msg);a.textContent='Open WhatsApp and send';
  try{localStorage.setItem('ths_enquiry_v1',JSON.stringify({n,t,d,at:new Date().toString()}))}catch(x){}
  ok.hidden=false;ok.textContent='Your message is ready. Tap below, check it, then press send in WhatsApp. ';a.target='_blank';a.rel='noopener';const nt=document.createElement('p');nt.className='small';nt.textContent='Nothing is sent until you tap Send in WhatsApp.';ok.append(a,nt);try{window.open(a.href,'_blank','noopener')}catch(x){}});
 }
