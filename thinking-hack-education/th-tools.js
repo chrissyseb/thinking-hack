@@ -11,7 +11,7 @@ var T=(typeof window!=="undefined"?window:globalThis).THTools={
     if(score===25)return 'Posting Group 2 or 1, depending on the subject ALs.';
     if(score<=30)return (al[0]<=7&&al[1]<=7)?'Posting Group 1.':'Posting Group 1 needs AL7 or better in English and Maths; please speak to your child\'s school about options.';
     return 'Please speak to your child\'s school about the options for this score.'},
-  fee:function(rate,perWeek,weeks){var per=rate*1.5,n=perWeek*weeks;return {line:'1.5 h × $'+rate+'/h = $'+per.toFixed(2)+'/lesson · '+n+' lessons/month × $'+per.toFixed(2)+'/lesson =',total:money(per*n)+'/month',trial:'Prefer to try first? One paid trial lesson: $'+per.toFixed(2)+', no commitment.',sum:'1.5 h × $'+rate+'/h = $'+per.toFixed(2)+'/lesson · '+n+' lessons/month × $'+per.toFixed(2)+'/lesson = '+money(per*n)+'/month'}},
+  fee:function(rate,perWeek,weeks,h){h=h||1.5;var per=rate*h,n=perWeek*weeks;return {line:h+' h × $'+rate+'/h = $'+per.toFixed(2)+'/lesson · '+n+' lessons/month × $'+per.toFixed(2)+'/lesson =',total:money(per*n)+'/month',trial:'Prefer to try first? One paid trial lesson: $'+per.toFixed(2)+', no commitment.',sum:h+' h × $'+rate+'/h = $'+per.toFixed(2)+'/lesson · '+n+' lessons/month × $'+per.toFixed(2)+'/lesson = '+money(per*n)+'/month'}},
   pace:function(min,marks,q){var m=min/marks;return {line:min+' min ÷ '+marks+' marks = '+m.toFixed(2)+' min per mark · '+q+' marks × '+m.toFixed(2)+' min =',total:'about '+(Math.round(m*q*2)/2)+' min'}}
 };
 if(typeof document==='undefined')return;
@@ -35,10 +35,10 @@ Object.keys(AGG).forEach(function(k){var ss=$$('[data-agg="'+k+'"] select');if(!
 
 /* Fees (rates from the TH.E rate card) */
 var L=[['P1–P4',65],['P5–P6 (PSLE)',70],['Sec 1–2',80],['Sec 3–4 (O‑Level)',85],['IP',100],['JC1',90],['JC2',95],['IB',105]],F=[1,2],W=[4,5],S={lvl:1,fq:0,wk:0};
-function fee(){var r=T.fee(L[S.lvl][1],F[S.fq],W[S.wk]);$('#fee-line').textContent=r.line;$('#fee-total').textContent=r.total;$('#fee-trial').textContent=r.trial}
+function fee(){var hs=document.getElementById('fc-hours'),r=T.fee(L[S.lvl][1],F[S.fq],W[S.wk],hs?+hs.value:1.5);$('#fee-line').textContent=r.line;$('#fee-total').textContent=r.total;$('#fee-trial').textContent=r.trial}
 if($('#fees')){pills('lvl',L.map(function(l){return l[0]+' · $'+l[1]+'/h'}),function(){return S.lvl},function(i){S.lvl=i;fee()});
 pills('fq',F.map(function(f){return f+'× a week'}),function(){return S.fq},function(i){S.fq=i;fee()});
-pills('wk',W.map(function(w){return w+' weeks'}),function(){return S.wk},function(i){S.wk=i;fee()});fee()}
+pills('wk',W.map(function(w){return w+' weeks'}),function(){return S.wk},function(i){S.wk=i;fee()});var hs0=document.getElementById('fc-hours');if(hs0)hs0.onchange=fee;fee()}
 
 /* Pacing (current SEAB paper formats) */
 var P=[['PSLE English Paper 1',70,55],['PSLE English Paper 2',110,95],['PSLE Maths Paper 1',60,45],['PSLE Maths Paper 2',90,55],['PSLE Science',105,100],['O-Level English Paper 2',110,50],['GP Paper 1',90,50],['GP Paper 2',90,50]],pm=$('#p-min'),pk=$('#p-marks'),pq=$('#p-q'),pi=4;
