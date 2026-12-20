@@ -137,7 +137,7 @@ label{font-size:15px}
 .scene img{display:block;width:100%;height:auto;aspect-ratio:var(--ar,3/2);object-fit:cover;border-radius:var(--r-scene);border:1px solid var(--line);background:#F4F8FD}
 .scene.wide img{border-radius:var(--r-scene)}
 .scene figcaption{font-size:14px;color:var(--ink-3);margin-top:10px}
-@media(max-width:600px){.scene img{border-radius:16px}.hero .scene img,.skl-band .scene img,.intro .scene img{aspect-ratio:16/10}}
+@media(max-width:600px){.scene img{border-radius:16px}}
 @media(max-width:520px){.th-header .th-cta{display:none!important}}
 
 /* ---- footer: lockup once, 2-column link list, exact copyright line ---- */
