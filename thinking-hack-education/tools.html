@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FFFDF6">
+<title>Parent Tools: PSLE, L1R5 & fee calculators · Thinking Hack Education</title>
+<meta name="description" content="Free calculators for Singapore parents: PSLE AL score and posting group, O-Level/SEC L1R5 and ELR2B2, tuition fee estimate, exam pacing and the Paper Match Finder.">
+<link rel="stylesheet" href="th-system.css?v=20dec3"><link rel="stylesheet" href="th-polish.css?v=20dec3"><link rel="stylesheet" href="th-type.css?v=20dec3"><link rel="stylesheet" href="th-fix.css?v=20dec3">
+<link rel="stylesheet" href="th-tools.css?v=20dec1">
+<link rel="canonical" href="https://thinking-hack-education.vercel.app/tools.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Thinking Hack Education"><meta property="og:title" content="Parent Tools: PSLE, L1R5 & fee calculators · Thinking Hack Education"><meta property="og:description" content="Free calculators for Singapore parents: PSLE AL score and posting group, O-Level/SEC L1R5 and ELR2B2, tuition fee estimate, exam pacing and the Paper Match Finder."><meta property="og:url" content="https://thinking-hack-education.vercel.app/tools.html"><meta property="og:image" content="https://thinking-hack-education.vercel.app/og-the-site.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Parent Tools: PSLE, L1R5 & fee calculators · Thinking Hack Education"><meta name="twitter:description" content="Free tools from Thinking Hack Education for Singapore students: WordWise Compass, Bedrock English, VocaBobby, EssayLab and TH.E Anywhere."><meta name="twitter:image" content="https://thinking-hack-education.vercel.app/og-the-site.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="th-rainbow" aria-hidden="true"></div>
+<header class="th-header"><div class="th-in">
+ <a class="brand" href="index.html"><img src="th-edu-lockup.svg" alt="Thinking Hack Education, home" height="56" width="185"></a>
+ <nav class="th-nav" aria-label="Main"><a href="index.html#specialist">Find a Specialist</a><a href="index.html#resources">Resources</a><a href="tools.html">Parent Tools</a><a href="gives.html">TH.E Gives</a><a href="enquire.html">Enquire</a></nav>
+ <details class="th-menu"><summary>Menu</summary><nav class="th-sheet" aria-label="Menu"><a href="index.html#specialist">Find a Specialist</a><a href="index.html#resources">Resources</a><a href="tools.html">Parent Tools</a><a href="gives.html">TH.E Gives</a><a href="enquire.html">Enquire</a><a href="https://wa.me/6590030002" target="_blank" rel="noopener">WhatsApp us</a></nav></details>
+ <a class="btn sm th-cta" href="https://wa.me/6590030002" target="_blank" rel="noopener">WhatsApp us</a>
+</div></header>
+<main id="main" class="tools">
+<header class="t-hero">
+<p class="eyebrow">PARENT TOOLS</p>
+<h1>Free calculators for Singapore parents</h1>
+<p class="sub">PSLE score, O-Level aggregates, tuition cost and exam pacing, worked out in seconds. Nothing you enter leaves this page.</p>
+<nav class="t-jump" aria-label="Tools on this page"><a href="#psle">PSLE AL score</a><a href="#l1r5">L1R5</a><a href="#elr2b2">ELR2B2</a><a href="#fees">Tuition fees</a><a href="#pacing">Exam pacing</a><a href="#finder">Paper Match Finder</a><a href="#brief">Request a Specialist</a></nav>
+</header>
+
+<section class="t-card" id="psle" aria-labelledby="psle-h">
+<p class="eyebrow">PSLE</p>
+<h2 id="psle-h">PSLE AL score calculator</h2>
+<p class="fine">Pick each subject's Achievement Level. The PSLE Score is the four ALs added up: 4 is best, 32 is the lowest.</p>
+<div class="t-grid" data-psle>
+<label>English<select data-al></select></label>
+<label>Mathematics<select data-al></select></label>
+<label>Science<select data-al></select></label>
+<label>Mother Tongue<select data-al></select></label>
+</div>
+<div class="t-out" aria-live="polite"><span class="t-line" id="psle-line"></span><span class="t-total" id="psle-total"></span></div>
+<p class="t-note" id="psle-pg"></p>
+<details><summary>AL bands (percentage of marks)</summary><table class="t-tab"><thead><tr><th scope="col">AL</th><th scope="col">Score</th></tr></thead><tbody><tr><td>AL1</td><td>90 and above</td></tr><tr><td>AL2</td><td>85–89</td></tr><tr><td>AL3</td><td>80–84</td></tr><tr><td>AL4</td><td>75–79</td></tr><tr><td>AL5</td><td>65–74</td></tr><tr><td>AL6</td><td>45–64</td></tr><tr><td>AL7</td><td>20–44</td></tr><tr><td>AL8</td><td>Below 20</td></tr></tbody></table></details>
+<div class="t-grid t-mini"><label>Got a percentage? Find the AL<input type="number" inputmode="numeric" min="0" max="100" id="pct" placeholder="e.g. 78"></label><p class="t-out t-small" aria-live="polite" id="pct-out">Type a score out of 100.</p></div>
+<p class="t-src">Sources: <a href="https://www.moe.gov.sg/psle-fsbb/psle/psle-scoring-system" target="_blank" rel="noopener">MOE, PSLE scoring</a> · <a href="https://www.moe.gov.sg/secondary/s1-posting/how-to-choose/what-are-posting-groups" target="_blank" rel="noopener">MOE, posting groups</a>. A guide only; your child's school confirms the posting group.</p>
+</section>
+
+<section class="t-card" id="l1r5" aria-labelledby="l1r5-h">
+<p class="eyebrow">O-LEVEL / SEC</p>
+<h2 id="l1r5-h">L1R5 calculator <span class="mn">for JC</span></h2>
+<p class="fine">English (L1) plus the five best relevant subjects (R5). Grades A1 = 1 up to F9 = 9. Lower is better.</p>
+<div class="t-grid" data-agg="l1r5">
+<label>English (L1)<select data-g></select></label>
+<label>Relevant subject 1<select data-g></select></label>
+<label>Relevant subject 2<select data-g></select></label>
+<label>Relevant subject 3<select data-g></select></label>
+<label>Relevant subject 4<select data-g></select></label>
+<label>Relevant subject 5<select data-g></select></label>
+</div>
+<div class="t-out" aria-live="polite"><span class="t-line" id="l1r5-line"></span><span class="t-total" id="l1r5-total"></span></div>
+<p class="t-note" id="l1r5-note"></p>
+</section>
+
+<section class="t-card" id="elr2b2" aria-labelledby="elr2b2-h">
+<p class="eyebrow">O-LEVEL / SEC</p>
+<h2 id="elr2b2-h">ELR2B2 calculator <span class="mn">for poly</span></h2>
+<p class="fine">English, two relevant subjects (R2) and the two best other subjects (B2), for the course you have in mind.</p>
+<div class="t-grid" data-agg="elr2b2">
+<label>English<select data-g></select></label>
+<label>Relevant subject 1<select data-g></select></label>
+<label>Relevant subject 2<select data-g></select></label>
+<label>Best other subject 1<select data-g></select></label>
+<label>Best other subject 2<select data-g></select></label>
+</div>
+<div class="t-out" aria-live="polite"><span class="t-line" id="elr2b2-line"></span><span class="t-total" id="elr2b2-total"></span></div>
+<p class="t-note" id="elr2b2-note"></p>
+<p class="t-src">Gross aggregate before bonus points. Each course sets its own relevant subjects and cut-off, and from the SEC (2027) some subjects taken at G2 are mapped for poly admission. Check <a href="https://www.moe.gov.sg/post-secondary/admissions/pse" target="_blank" rel="noopener">MOE post-secondary admissions</a> and <a href="https://www.seab.gov.sg/secondary-education-certificate-sec/" target="_blank" rel="noopener">SEAB, SEC</a>.</p>
+</section>
+
+<section class="t-card" id="fees" aria-labelledby="fees-h">
+<p class="eyebrow">RATES &amp; POLICIES</p>
+<h2 id="fees-h">Estimate your tuition cost <span class="mn">no hidden fees</span></h2>
+<p class="t-lab">Level</p><div class="t-pills" data-pills="lvl"></div>
+<p class="t-lab">Lessons a week (1.5 h each)</p><div class="t-pills" data-pills="fq"></div>
+<p class="t-lab">Weeks in the month</p><div class="t-pills" data-pills="wk"></div>
+<div class="t-out" aria-live="polite"><span class="t-line" id="fee-line"></span><span class="t-total" id="fee-total"></span></div>
+<p class="t-note" id="fee-trial"></p>
+<p class="fine">Matching fee $0 · deposit $0 · contract none. Same rate at home or online.</p>
+<p class="fine">For context: Singapore families pay a median of S$390 a month for a home tutor, from S$325 at primary to S$553 at JC (MindFlex Singapore Home Tuition Report 2026–27).</p>
+<details><summary>How TH.E is paid</summary><p>You only ever pay the published lesson rate, directly to your Specialist after each lesson. That is the only payment you make. TH.E is paid separately: your Specialist passes us 50% of the first month's lesson fees, the usual agency practice in Singapore. It comes out of their fee, never added on top of yours, and nothing is charged after the first month.</p></details>
+<details><summary>Sick days, CCA clashes &amp; make-ups</summary><p>Parents can reschedule free with 24 hours' notice. Other cancellations under 24 hours are charged at 50%. Same-day illness with an MC is never charged. Make-up lessons are arranged within 2 weeks; if one can't be fitted in, it isn't charged. If your Specialist cancels, you're never charged and we arrange a make-up.</p></details>
+<p><a class="btn" href="#brief">Check Specialist availability for this schedule →</a></p>
+</section>
+
+<section class="t-card" id="pacing" aria-labelledby="pacing-h">
+<p class="eyebrow">EXAM PACING</p>
+<h2 id="pacing-h">Minutes per mark</h2>
+<p class="fine">How long a question is worth, so your child doesn't spend ten minutes on a two-mark answer.</p>
+<p class="t-lab">Pick a paper or type your own</p><div class="t-pills" data-pills="paper"></div>
+<div class="t-grid t-3">
+<label>Paper length (minutes)<input type="number" inputmode="numeric" min="1" id="p-min"></label>
+<label>Total marks<input type="number" inputmode="numeric" min="1" id="p-marks"></label>
+<label>This question is worth<input type="number" inputmode="numeric" min="1" id="p-q" value="4"></label>
+</div>
+<div class="t-out" aria-live="polite"><span class="t-line" id="pace-line"></span><span class="t-total" id="pace-total"></span></div>
+<p class="t-note">Leave the last 5–10 minutes for checking. Paper lengths and marks follow the current SEAB formats; check your child's school paper, as school exams can differ.</p>
+</section>
+
+<section class="t-card" id="finder" aria-labelledby="finder-h">
+<p class="eyebrow">PAPER MATCH FINDER</p>
+<h2 id="finder-h">Where is your child losing marks? <span class="mn">tap one</span></h2>
+<p class="fine">Pick the closest match. You'll see what examiners look for and what a Specialist would work on first.</p>
+<div class="t-pills" data-pills="bn"></div>
+<div class="t-finder">
+<div><p class="t-lab">WHAT EXAMINERS LOOK FOR</p><p id="bn-look"></p></div>
+<div><p class="t-lab">THE COMMON SLIP</p><p id="bn-slip"></p></div>
+<div><p class="t-lab">WHAT WE'D WORK ON FIRST</p><p id="bn-fix"></p><p class="t-ex" id="bn-ex"></p><a id="bn-go" href="#brief">Request a Specialist for this →</a></div>
+</div>
+<p class="fine">A guide, not an automatic match: Christine reviews every brief personally.</p>
+</section>
+
+<section class="t-card" id="brief" aria-labelledby="brief-h">
+<p class="eyebrow">STEP 1 OF 2</p>
+<h2 id="brief-h">The right Specialist for the exact paper your child is sitting.</h2>
+<div class="t-grid t-3">
+<label>Exam<select id="b-exam"><option>PSLE</option><option>Primary P1–P4</option><option>O-Level</option><option>IP (Sec 1–4)</option><option>A-Level</option></select></label>
+<label>Subject<select id="b-subj"><option>English</option><option>Maths</option><option>Science</option><option>Social Studies</option><option>History / Geography</option><option>Literature</option><option>General Paper</option></select></label>
+<label>Needs most help with<select id="b-need"><option>Not sure yet</option><option>Writing / essays</option><option>Comprehension</option><option>Problem sums</option><option>Open-ended answers</option><option>Source questions (SBQ)</option><option>GP Paper 2 AQ</option></select></label>
+</div>
+<p><a class="btn" id="b-go" href="https://wa.me/6590030002" target="_blank" rel="noopener">Next: area &amp; times →</a></p>
+<p class="fine">Next opens WhatsApp with your brief ready; nothing is sent until you press send.</p>
+<p class="fine">No matching fee · No deposit · No contract</p>
+</section>
+</main>
+<footer class="th-footer"><div class="th-in">
+ <a class="brand" href="index.html"><img src="th-edu-lockup.svg" alt="Thinking Hack Education, home" height="56" width="185" loading="lazy"></a>
+ <nav aria-label="Thinking Hack sites"><a href="https://thinking-hack-education.vercel.app/">Thinking Hack Education</a><a href="https://wordwise-compass.vercel.app/" data-live="/english-compass">WordWise Compass</a><a href="https://bedrock-english.vercel.app/" data-live="/english-bedrock">Bedrock English</a><a href="https://thinking-hack.vercel.app/">Thinking Hack</a></nav>
+ <p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p>
+ <p class="legal">Not affiliated with MOE or SEAB</p>
+</div></footer>
+
+<script src="th-tools.js?v=20dec1" defer></script>
+</body>
+</html>
