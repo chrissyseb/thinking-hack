@@ -30,3 +30,5 @@ details>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
 .textpage a{color:var(--ink);text-decoration-color:var(--accent,#5E96E3);text-underline-offset:3px}
 
 .dark .by{color:rgba(255,253,246,.72)!important}
+
+/* fit360 */@media (max-width:400px){html body header .brand img:not(#_){max-width:calc(100vw - 150px)!important;height:auto!important}html body header:not(#_){gap:10px}html body .th-menu summary:not(#_){padding-left:16px!important;padding-right:16px!important}}
