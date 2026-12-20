@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thinking Hack Singapore | Learning tools and websites for small businesses</title>
+<meta name="description" content="Thinking Hack is a Singapore company building learning tools for students (TH.E) and websites, apps and AI systems for small businesses (TH.S).">
+<meta name="theme-color" content="#FFFDF6">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Thinking Hack">
+<meta property="og:title" content="Thinking Hack Singapore">
+<meta property="og:description" content="Thinking Hack is a Singapore company building learning tools for students (TH.E) and websites, apps and AI systems for small businesses (TH.S).">
+
+
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Thinking Hack","logo":"https://thinking-hack.vercel.app/th-lockup.svg","url":"https://thinking-hack.vercel.app/","founder":{"@type":"Person","name":"Christine Sebastian"},"areaServed":"SG","address":{"@type":"PostalAddress","addressCountry":"SG"},
+"subOrganization":[{"@type":"Organization","name":"Thinking Hack Education","alternateName":"TH.E"},{"@type":"Organization","name":"Thinking Hack Solutions","alternateName":"TH.S"}],
+"contactPoint":{"@type":"ContactPoint","contactType":"enquiries","url":"/api/whatsapp","areaServed":"SG","availableLanguage":["English"]}}
+</script>
+<style>
+:root{--ink:#191A18;--ink2:#191A18;--soft:rgba(25,26,24,.74);--paper:#FFFDF6;--line:rgba(25,26,24,.12);
+--yellow:#FFD040;--magenta:#D94EAD;--orange:#FF9C4C;--lime:#7BD974;--blue:#5E96E3;--teal:#3ECECE;--purple:#A666D8;
+--display:"TH Serif",Georgia,serif;--body:"TH Sans",system-ui,sans-serif;--hl:var(--yellow)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--body);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}
+h3{font-size:clamp(1.6rem,2.4vw,2rem)}
+p{margin:0 0 1em;text-wrap:pretty}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+.hl{background:linear-gradient(transparent 52%,color-mix(in srgb,var(--hl) 70%,transparent) 52%,color-mix(in srgb,var(--hl) 70%,transparent) 92%,transparent 92%);padding:0 .12em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:10px 14px;z-index:20}
+.skip:focus{left:8px}.skip{min-height:44px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:2px}
+[id]{scroll-margin-top:90px}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.lockup{display:flex;align-items:center;gap:.55em;text-decoration:none;color:var(--ink);font-size:44px}
+.lockup .hex{width:1em;height:1em;flex:none}
+.lockup .wm{display:block;height:.5em;aspect-ratio:415.8/34.8;background:currentColor;-webkit-mask:url(wordmark-th-tight.svg) center/contain no-repeat;mask:url(wordmark-th-tight.svg) center/contain no-repeat}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.top nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:.95rem}
+.top nav a{text-decoration:none;padding:6px 4px;min-height:44px;display:inline-flex;align-items:center;background:linear-gradient(var(--yellow),var(--yellow)) 0 88%/0 .35em no-repeat;transition:background-size .25s ease}
+.top nav a:hover{background-size:100% .35em}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.75em 1.3em;border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:600 1rem var(--body);text-decoration:none;border-radius:999px;box-shadow:4px 4px 0 var(--yellow);transition:transform .2s ease,box-shadow .2s ease;touch-action:manipulation}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--yellow)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:none}
+.btn.ghost:hover{background:var(--yellow);transform:none}
+.top nav a.btn{background:var(--ink);color:var(--paper);}.top .btn{min-height:44px;padding:.5em 1.1em;font-size:.92rem;box-shadow:none}
+
+/* hero */
+.hero{position:relative;padding:clamp(48px,8vw,104px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(24px,5vw,64px);align-items:center}
+.hero .big{font-size:clamp(46px,8.6vw,118px);gap:.4em;margin-bottom:clamp(28px,4vw,48px)}
+.biglock{height:64px;width:auto;margin-bottom:clamp(24px,4vw,40px)}@media(max-width:600px){.biglock{height:44px}.hexfield{width:260px;max-width:260px;margin:32px auto 0!important;justify-self:center}.hexfield .tag{font-size:14px}.tag.t1{left:0}.tag.t2{right:0}}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.4rem);max-width:13ch}
+.lede{font-size:clamp(1.08rem,1.4vw,1.25rem);color:var(--soft);max-width:34em;margin:1.2em 0 1.8em}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hexfield{position:relative;aspect-ratio:1;max-width:460px;justify-self:end;width:100%}
+.hexfield img{position:absolute;inset:8%;width:84%;height:84%;animation:turn 60s linear infinite}
+.hexfield .ring{position:absolute;inset:0;border:2px dashed var(--line);border-radius:50%}
+.hexfield .tag{position:absolute;font:600 .9rem var(--body);background:var(--paper);border:2px solid var(--ink);padding:.35em .8em;border-radius:999px;white-space:nowrap}
+.tag.t1{top:6%;left:-4%;box-shadow:3px 3px 0 var(--yellow)}
+.tag.t2{bottom:12%;right:-2%;box-shadow:3px 3px 0 var(--blue)}
+.tag.t3{bottom:-2%;left:10%;box-shadow:3px 3px 0 var(--purple)}
+@keyframes turn{to{transform:rotate(360deg)}}
+
+/* rainbow band */
+.band{display:flex;height:10px}
+.band i{flex:1}
+.band i:nth-child(1){background:var(--yellow)}.band i:nth-child(2){background:var(--magenta)}.band i:nth-child(3){background:var(--orange)}.band i:nth-child(4){background:var(--lime)}.band i:nth-child(5){background:var(--blue)}.band i:nth-child(6){background:var(--teal)}.band i:nth-child(7){background:var(--purple)}
+
+/* group map */
+.s{padding:clamp(64px,9vw,128px) 0}
+.intro{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(36px,5vw,64px)}
+.intro p{color:var(--soft);font-size:1.12rem;margin:0}
+.map{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:auto auto;gap:18px}
+.co{position:relative;border:2px solid var(--ink);border-radius:var(--r-card);padding:clamp(24px,3vw,40px);background:var(--paper);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:10px;transition:transform .25s ease,box-shadow .25s ease}
+.co:hover{transform:translate(-3px,-3px);box-shadow:7px 7px 0 var(--c)}
+.co.edu{grid-row:span 2;background:var(--yellow);--c:var(--ink)}
+.co.sol{--c:var(--blue)}
+.co.grp{--c:var(--purple)}
+.co .abbr{font:700 clamp(3.4rem,8vw,7rem)/.9 var(--display);letter-spacing:-.02em}
+.co.edu .abbr{font-size:clamp(5rem,13vw,11rem)}
+.co h3{font-size:clamp(1.5rem,2.2vw,1.9rem)}
+.co p{margin:0;color:var(--ink2);max-width:30em}
+.co .go{margin-top:auto;padding-top:10px;font-weight:600}
+.pill{align-self:flex-start;font:600 .8rem var(--body);border:1.5px solid var(--ink);border-radius:999px;padding:.2em .75em;background:var(--paper)}
+
+/* product ledgers */
+.ledger{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ledger li{display:grid;grid-template-columns:14px minmax(0,1.1fr) minmax(0,1.6fr) auto;gap:clamp(14px,2.5vw,32px);align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line)}
+.ledger .dot{width:14px;height:14px;align-self:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--c)}
+.ledger strong{font:600 clamp(1.4rem,2vw,1.75rem)/1.1 var(--display)}
+.ledger p{margin:0;color:var(--soft)}
+.ledger .st{font-size:.875rem;font-weight:600}.ledger .st a{display:inline-flex;align-items:center;min-height:44px}.dark .btn.ghost{background:transparent;color:var(--paper);box-shadow:none}.sticky .btn{margin:6px 6px 0 0}
+.ledger a{font-weight:600}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,88px);align-items:start}
+.split .sticky{position:sticky;top:110px}
+.split .sticky p{color:var(--soft);font-size:1.1rem;margin-top:1em}
+
+.dark{background:var(--ink);color:var(--paper)}
+.dark .ledger{border-color:var(--paper)}
+.dark .ledger li{border-color:rgba(255,253,246,.2)}
+.dark .ledger p,.dark .split .sticky p{color:rgba(255,253,246,.82)}
+.dark .btn{background:var(--paper);color:var(--ink);border-color:var(--paper);box-shadow:4px 4px 0 var(--blue)}
+.dark .hl{--hl:var(--blue);color:var(--paper)}
+.note{font-size:.95rem;border-left:4px solid var(--teal);padding:.2em 0 .2em 1em;margin-top:1.6em!important}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px}
+.plan{border:2px dashed var(--ink);border-radius:22px;padding:clamp(24px,3vw,36px)}
+.plan p{color:var(--soft);margin:.6em 0 0}
+
+/* gives */
+.gives{background:var(--lime)}
+.gives .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.gives .hl{--hl:var(--paper)}
+.gives p{font-size:1.15rem;max-width:32em}
+
+/* contact */
+.contact{text-align:left}
+.contact h2{font-size:clamp(3rem,8vw,6.6rem);max-width:12ch}
+.contact p{color:var(--soft);font-size:1.15rem;max-width:32em;margin:1.2em 0 1.8em}
+
+footer{border-top:2px solid var(--ink);padding:32px 0 40px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+footer .lockup{font-size:32px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+ .hero .wrap,.intro,.split,.gives .wrap{grid-template-columns:1fr}
+ .hexfield{justify-self:start;max-width:300px}
+ .split .sticky{position:static}
+ .top nav a:not(.btn){display:none}
+}
+@media (max-width:640px){
+ .map,.plans{grid-template-columns:1fr}
+ .co.edu{grid-row:auto}
+ .top .lockup{font-size:28px;min-height:44px}.top .btn{padding:.45em .9em;font-size:.875rem}.top nav{gap:0}
+ .ledger li{grid-template-columns:14px minmax(0,1fr);row-gap:6px}
+ .ledger li>p,.ledger li>.st{grid-column:2}
+ .hexfield{max-width:230px;margin-left:20px}
+}
+@media (prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+<link rel="canonical" href="https://thinking-hack.vercel.app/"><meta property="og:url" content="https://thinking-hack.vercel.app/"><meta property="og:image" content="https://thinking-hack.vercel.app/og-thinking-hack.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="th-system.css"><style>:root{--accent:#FFD040}</style>
+<link rel="stylesheet" href="th-polish.css">
+<style id="site-polish">
+.hero{padding:clamp(40px,6vw,88px) 0}
+.hero .wrap{grid-template-columns:1.05fr .95fr}
+.hero h1{font-size:clamp(2.3rem,4.2vw,3.8rem)!important;max-width:16ch;line-height:1.05}
+h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}
+.s{padding:clamp(56px,8vw,104px) 0}
+.map{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+.co{border:1px solid var(--line)!important;border-radius:var(--r-card)!important;background:#fff!important;box-shadow:none!important;padding:clamp(24px,3vw,32px)}
+.co:hover{transform:none!important;box-shadow:none!important;border-color:var(--ink)!important}
+.co.edu{grid-row:auto}.co.grp{grid-column:1/-1}
+.co .scene{margin-bottom:8px}
+.co .abbr,.co.edu .abbr{font-size:clamp(2.4rem,4.4vw,3.4rem)}
+.co .go{font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.pill{border-color:var(--line);font-size:14px}
+.ledger{border-top:1px solid var(--ink)}
+.ledger .st{font-size:14px}
+.ledger .dot{width:12px;height:12px}
+.gives{background:#fff;border-top:1px solid var(--line)}
+.gives .hl{color:inherit}
+.contact h2{font-size:clamp(2rem,4.6vw,3.4rem);max-width:none}
+.plan{border:1px solid var(--line)!important;border-style:solid!important;border-radius:var(--r-card)!important}
+.dark .ledger p,.dark .split .sticky p{color:rgba(255,255,255,.86)}
+@media(max-width:860px){.map{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr}.split{grid-template-columns:1fr}.split .sticky{position:static}.ledger li{grid-template-columns:14px minmax(0,1fr)}.ledger li p,.ledger li .st{grid-column:2}.intro{grid-template-columns:1fr}.gives .wrap{grid-template-columns:1fr}.plans{grid-template-columns:1fr}}
+@media(max-width:600px){.hero{padding:28px 0 32px}.hero .scene{max-width:420px}.hero h1{max-width:none!important}}
+</style>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="th-type.css"><link rel="stylesheet" href="th-fix.css"><style id="th-more-css">.th-more{padding:40px 0;border-top:1px solid #0001}.th-more h2{font-size:22px;margin:0 0 12px}.th-more .row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}.th-more a{display:inline-block;padding:10px 14px;border:1px solid #0002;border-radius:10px;text-decoration:none;color:inherit;font-weight:600}.th-more a:hover{background:#0000000a}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="th-rainbow" aria-hidden="true"></div>
+<header class="th-header"><div class="th-in">
+ <a class="brand" href="https://thinking-hack.vercel.app/"><img src="th-lockup.svg" alt="Thinking Hack, home" height="48" width="290"></a>
+ <nav class="th-nav" aria-label="Main"><a href="#education">Education</a><a href="#solutions">Solutions</a><a href="#plans">What's Next</a></nav>
+ <details class="th-menu"><summary>Menu</summary><nav class="th-sheet" aria-label="Menu"><a href="#education">Education</a><a href="#solutions">Solutions</a><a href="#plans">What's Next</a><a href="/api/whatsapp" target="_blank" rel="noopener">WhatsApp us</a></nav></details>
+ <a class="btn sm th-cta" href="/api/whatsapp" target="_blank" rel="noopener">WhatsApp us</a>
+</div></header>
+
+<main id="main">
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap">
+  <div>
+   <img class="biglock" src="th-lockup.svg" alt="Thinking Hack" width="387" height="64" fetchpriority="high">
+   <h1 id="h1">Learning That <span class="hl">Sticks.</span> Systems That Sell.</h1>
+   <p class="lede">Thinking Hack is a Singapore company with two businesses. One teaches children. The other builds AI tools for small businesses. Both run on the same idea: find what actually works, then make it simple enough to use every day.</p>
+   <div class="ctas">
+    <a class="btn" href="#education">For parents and schools</a>
+    <a class="btn ghost" href="#solutions">For businesses</a>
+   </div>
+  </div>
+  <div class="hexfield" aria-hidden="true"><span class="ring"></span><img src="logo.svg" alt="" width="400" height="400"><span class="tag t1">TH.E · Education</span><span class="tag t2">TH.S · Solutions</span></div>
+ </div>
+</section>
+<section class="s" aria-labelledby="map-h">
+ <div class="wrap">
+  <div class="intro reveal">
+   <h2 id="map-h">One Name. <span class="hl">Two Businesses</span>, and a Plan.</h2>
+   <p>Thinking Hack started in the tuition room. Founder Christine Sebastian has spent over a decade preparing students for exams. The methods that worked there became products, and the systems that ran them became a second business.</p>
+  </div>
+  <div class="map">
+   <a class="co edu reveal" href="#education">
+    <figure class="scene" style="--ar:1000/666"><img src="img/education.webp" alt="A student's hand highlighting a line on a comprehension passage" width="1000" height="666" loading="lazy" decoding="async"></figure>
+    <span class="abbr" translate="no">TH.E</span>
+    <h3>Thinking Hack Education</h3>
+    <p>Practice, foundations and games for Singapore students, built by an Exam Preparation Specialist. Children learn at home without needing a tutor in the room.</p>
+    <span class="go">See the products →</span>
+   </a>
+   <a class="co sol reveal" href="#solutions">
+    <figure class="scene" style="--ar:1000/666"><img src="img/solutions.webp" alt="A small shop counter with a tablet, paper bags and a bell, seen from behind the counter" width="1000" height="666" loading="lazy" decoding="async"></figure>
+    <span class="abbr" translate="no">TH.S</span>
+    <h3>Thinking Hack Solutions</h3>
+    <p>Websites, apps and AI systems for Singapore small businesses.</p>
+    <span class="go">See what we build →</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="s" id="education" aria-labelledby="edu-h" style="border-top:1px solid var(--line)">
+ <div class="wrap split">
+  <div class="sticky reveal">
+   <h2 id="edu-h">Practice That <span class="hl">Finds the Gap</span>.</h2>
+   <p>Every TH.E product comes out of real lessons with real Singapore students. Each one does a single job, so children know what to do next and parents can see where they stand.</p>
+   <a class="btn" href="https://thinking-hack-education.vercel.app/">Visit Thinking Hack Education</a> <a class="btn ghost" href="/api/whatsapp" rel="noopener">Ask about TH.E</a>
+  </div>
+  <ul class="ledger reveal">
+   <li style="--c:var(--yellow)"><span class="dot"></span><span class="nm"><strong translate="no">TH.E Anywhere</strong></span><p>Skill-by-skill online practice in English, Maths, Science and Humanities, P1 to JC. Your child works through practice at home, and you can see what they've got and what still needs work.</p><span class="st"><a href="https://the-anywhere.vercel.app/">Try TH.E Anywhere</a></span></li>
+   <li style="--c:var(--magenta)"><span class="dot"></span><span class="nm"><strong>Bedrock English</strong><small class="by">by TH.E</small></span><p>The English foundation: grammar, vocabulary and sentence control, taught in the right order so the rest has something to stand on.</p><span class="st"><a href="https://bedrock-english.vercel.app/" data-live="/english-bedrock">Start Bedrock English</a></span></li>
+   <li style="--c:var(--orange)"><span class="dot"></span><span class="nm"><strong translate="no">VocaBobby</strong><small class="by">by TH.E</small></span><p>A game where children climb levels by learning words. Free core from beginner to advanced, with a PSLE-level edition.</p><span class="st"><a href="https://vocabobby.vercel.app">Play VocaBobby</a></span></li>
+   <li style="--c:var(--lime)"><span class="dot"></span><span class="nm"><strong translate="no">EssayLab</strong><small class="by">by TH.E</small></span><p>Essay marking with clear feedback a student can act on.</p><span class="st"><a href="https://essaylab-sg.vercel.app" rel="noopener">Visit EssayLab</a></span></li>
+   <li style="--c:var(--blue)"><span class="dot"></span><span class="nm"><strong>WordWise Compass</strong><small class="by">by TH.E</small></span><p>A short diagnostic that shows where your child is in English, and what to work on first.</p><span class="st"><a href="https://wordwise-compass.vercel.app/" data-live="/english-compass">Take WordWise Compass</a></span></li>
+   <li style="--c:var(--teal)"><span class="dot"></span><span class="nm"><strong>Thinking Hack Exam Notes</strong><small class="by">by TH.E</small></span><p>Exam notes for PSLE, O-Level, GP and Literature, one subject per pack.</p><span class="st"><a href="https://thinking-hack-exam-notes.vercel.app/">See the packs</a></span></li>
+   
+  </ul>
+ </div>
+</section>
+
+<section class="s gives" aria-labelledby="gives-h">
+ <div class="wrap">
+  <div class="reveal">
+   <h2 id="gives-h"><span translate="no">TH.E</span> <span class="hl">Gives</span></h2>
+   <p>Children in children's homes get TH.E free. Companies can sponsor a home and cover its access. If your company wants to sponsor one, message us and we'll tell you how it works.</p>
+  </div>
+  <div class="reveal"><a class="btn" href="/api/whatsapp" rel="noopener">Sponsor a home</a></div>
+ </div>
+</section>
+
+<section class="s dark" id="solutions" aria-labelledby="sol-h">
+ <div class="wrap split">
+  <div class="sticky reveal">
+   <h2 id="sol-h">More Enquiries. <span class="hl">Less</span> Chasing.</h2>
+   <p>Thinking Hack Solutions builds the systems we first built for ourselves: sites that bring in enquiries, tools that follow up, and checks that find weak spots before someone else does.</p>
+   <a class="btn" href="https://thinking-hack-solutions.vercel.app/">Visit Thinking Hack Solutions</a> <a class="btn ghost" href="/api/whatsapp" rel="noopener">Talk to TH.S</a>
+  </div>
+  <ul class="ledger reveal">
+   <li style="--c:var(--blue)"><span class="dot"></span><span class="nm"><strong>Websites and apps</strong><small class="by">by TH.S</small></span><p>One-page business sites from S$299 (founding offer: S$199 for the first 10 clients), and simple apps built around how you work.</p><span class="st"></span></li>
+   <li style="--c:var(--teal)"><span class="dot"></span><span class="nm"><strong>AI work</strong><small class="by">by TH.S</small></span><p>Assistants and automations that take repetitive work off your plate: replies, follow-ups, scheduling.</p><span class="st"></span></li>
+   <li style="--c:var(--magenta)"><span class="dot"></span><span class="nm"><strong>The Lead Engine</strong><small class="by">by TH.S</small></span><p>Captures enquiries and keeps them moving, so fewer leads go cold. There's an edition built for insurance agents.</p><span class="st">Insurance edition</span></li>
+   <li style="--c:var(--yellow)"><span class="dot"></span><span class="nm"><strong translate="no">TH.S Security Check</strong><small class="by">by TH.S</small></span><p>A readiness audit of your website and accounts. You get a plain-English list of what to fix, in order of importance.</p><span class="st">Readiness audit</span></li>
+   <li style="--c:var(--purple)"><span class="dot"></span><span class="nm"><strong>ThinkAI Starter</strong><small class="by">by TH.S</small></span><p>A course that teaches young people to use AI well.</p><span class="st"><a href="https://thinkai-starter.vercel.app/">ThinkAI Starter</a></span></li>
+   <li style="--c:var(--purple)"><span class="dot"></span><span class="nm"><strong>ThinkAI Build</strong><small class="by">by TH.S</small></span><p>A course that teaches beginners to turn an idea into a real app with AI.</p><span class="st"><a href="https://thinkai-build.vercel.app/">ThinkAI Build</a></span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="s" id="plans" aria-labelledby="plans-h">
+ <div class="wrap">
+  <div class="intro reveal">
+   <h2 id="plans-h">What's <span class="hl" style="--hl:var(--purple)">Next</span>.</h2>
+   <p>These are plans, not things we've done yet. We're putting them here so partners know where Thinking Hack is heading.</p>
+  </div>
+  <div class="plans">
+   <div class="plan reveal" style="border-color:var(--purple)">
+    <span class="pill">Plan</span>
+    <h3 style="margin-top:.5em">IP and Licensing</h3>
+    <p>Licensing Thinking Hack methods, characters and products to schools, centres and partners.</p>
+   </div>
+   <div class="plan reveal" style="border-color:var(--orange)">
+    <span class="pill">Plan</span>
+    <h3 style="margin-top:.5em">Old Businesses, New Engines</h3>
+    <p>Taking on established businesses and running them better with AI.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="s contact" aria-labelledby="contact-h" style="border-top:1px solid var(--line)">
+ <div class="wrap reveal">
+  <h2 id="contact-h">Start with a <span class="hl">Message.</span></h2>
+  <p>Parent, school, business owner or partner: tell us what you need on WhatsApp, and we'll point you to the right part of Thinking Hack.</p>
+  <a class="btn" href="/api/whatsapp" rel="noopener">WhatsApp +65 9003 0002</a>
+ </div>
+</section>
+</main>
+
+<div class="band" aria-hidden="true"></div>
+<section class="th-more" aria-labelledby="more-h"><div class="wrap"><h2 id="more-h">More from Thinking Hack</h2><p><b>Thinking Hack Education</b></p><div class="row"><a href="https://the-anywhere.vercel.app/" rel="noopener">TH.E Anywhere</a><a href="https://thinking-hack-exam-notes.vercel.app/" rel="noopener">Thinking Hack Exam Notes</a><a href="https://bedrock-english.vercel.app/" rel="noopener">Bedrock English</a><a href="https://vocabobby.vercel.app" rel="noopener">VocaBobby</a><a href="https://essaylab-sg.vercel.app" rel="noopener">EssayLab</a></div><p><b>Thinking Hack Solutions</b></p><div class="row"><a href="https://thinking-hack-solutions.vercel.app/" rel="noopener">Websites and apps</a><a href="https://thinking-hack-solutions.vercel.app/" rel="noopener">AI work</a><a href="https://thinking-hack-solutions.vercel.app/" rel="noopener">The Lead Engine</a><a href="https://thinking-hack-solutions.vercel.app/" rel="noopener">TH.S Security Check</a></div></div></section>
+<footer class="th-footer"><div class="th-in">
+ <a class="brand" href="https://thinking-hack.vercel.app/"><img src="th-lockup.svg" alt="Thinking Hack, home" height="48" width="290" loading="lazy"></a>
+ <nav aria-label="Thinking Hack sites"><a href="https://thinking-hack-education.vercel.app/">Thinking Hack Education</a><a href="https://thinking-hack-solutions.vercel.app/">Thinking Hack Solutions</a><a href="https://wordwise-compass.vercel.app/" data-live="/english-compass">WordWise Compass</a><a href="https://bedrock-english.vercel.app/" data-live="/english-bedrock">Bedrock English</a><a href="https://thinkai-starter.vercel.app/">ThinkAI Starter</a><a href="https://thinkai-build.vercel.app/">ThinkAI Build</a></nav>
+ <p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p>
+ <p class="legal">Not affiliated with MOE or SEAB</p>
+ <p class="legal fineprint">Thinking Hack Education is an independent provider. PSLE, O-Level and SEC are referred to only to describe the level of content.</p>
+</div></footer>
+<script>
+(()=>{const els=document.querySelectorAll('.reveal');
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+els.forEach(e=>io.observe(e))})();
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
+<script src="th-motion.js" defer></script>
+</body>
+</html>

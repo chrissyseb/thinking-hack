@@ -1,0 +1,2 @@
+/* Course engine: once a learner opens a lesson/quiz, shrink the intro and bring the lesson into view (mobile). */
+(function(){if(typeof window.go!=="function")return;var g=window.go;window.go=function(){g.apply(this,arguments);document.body.classList.add("started");if(matchMedia("(max-width:820px)").matches){var v=document.getElementById("view");if(v)v.scrollIntoView({block:"start"});window.scrollBy(0,-70)}}})();

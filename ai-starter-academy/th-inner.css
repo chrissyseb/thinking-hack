@@ -1,0 +1,23 @@
+/* Inner course screens: lessons, quizzes, review, certificate. Brand: hexagon gradient + highlighter. */
+main article h2:focus,main article h2:focus-visible,#view [tabindex="-1"]:focus,#view [tabindex="-1"]:focus-visible{outline:0!important;box-shadow:none!important}
+.bar{height:10px!important;border-radius:999px!important;background:rgba(25,26,24,.08)!important}
+.bar i{background:var(--hexgrad,linear-gradient(90deg,#FFD040,#FF9C4C,#D94EAD,#A666D8,#5E96E3,#3ECECE,#7BD974))!important;border-radius:999px;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+@media(min-width:821px){nav.side{max-height:calc(100vh - 24px);overflow:auto;scrollbar-width:thin}}
+nav.side button.done::after{content:"";width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%237BD974'/%3E%3Cpath d='M4.5 8.3l2.4 2.4 4.6-4.8' fill='none' stroke='%23191A18' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat!important}
+.track button.on{background:var(--ink)!important;color:#fff!important}
+.nav2 .btn{min-width:150px}
+.quiz label:has(input:checked){border-color:#5E96E3;background:color-mix(in srgb,#5E96E3 10%,#fff)}
+.box.why{border-left-color:#FF9C4C!important}
+.nextstep{border-left-color:#A666D8!important}
+.cert{position:relative;overflow:hidden;background:#fff!important;box-shadow:none!important;border:1px solid rgba(25,26,24,.14)!important;border-radius:20px!important}
+.cert::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--hexgrad,linear-gradient(90deg,#FFD040,#FF9C4C,#D94EAD,#A666D8,#5E96E3,#3ECECE,#7BD974))}
+.cert::after{content:"Thinking Hack Education";display:block;margin-top:18px;font:600 .8rem "TH Sans",system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:rgba(25,26,24,.6)}
+.cert .cc{background:linear-gradient(transparent 58%,color-mix(in srgb,#FFD040 70%,transparent) 58% 92%,transparent 92%);display:inline-block;padding:0 .2em}
+body.started .intro .scene{display:none}
+body.started .intro{grid-template-columns:1fr!important;padding-top:20px!important}
+body.started .intro p{display:none}
+body.started .intro h1{font-size:clamp(1.6rem,3vw,2.2rem)!important}
+body.started .wrap{padding-top:18px!important}
+.track button{border-radius:999px!important;border:1px solid var(--ink)!important;font-size:14px;background:none}
+.track button.on{background:var(--ink)!important;color:#fff!important}
+.cert{outline:0!important}

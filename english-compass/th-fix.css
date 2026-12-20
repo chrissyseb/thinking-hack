@@ -1,0 +1,30 @@
+/* th-fix.css — shared brand fixes (identical in every Thinking Hack site folder) */
+body{margin:0}
+/* TH.E Education lockup (hexagon + THINKING HACK + EDUCATION) */
+.th-header .brand img[src*="edu-lockup"],.th-footer .brand img[src*="edu-lockup"]{height:56px;width:auto}
+@media(max-width:760px){.th-header .brand img[src*="edu-lockup"]{height:54px}}
+@media(max-width:420px){.th-header .brand img[src*="edu-lockup"]{height:48px}}
+/* tap targets */
+.th-footer nav a{min-height:44px;padding:10px 0}
+.th-footer .legal a{display:inline-flex;align-items:center;min-height:44px}
+.th-menu summary,details>summary{box-sizing:border-box}
+details>summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.track button,nav.side button,.side button{min-height:44px}
+/* product ledger: "by TH.E" goes on its own line under the name, never in a narrow column */
+.ledger .nm{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0}
+.ledger .nm strong{display:block}
+.by{display:block;font:500 .875rem/1.3 var(--font-b,Inter,system-ui,sans-serif);color:var(--ink-3,#5b5c58);margin-top:2px;letter-spacing:0}
+.ledger li{align-items:start}
+.ledger .dot{margin-top:.45em;align-self:start}
+@media(max-width:860px){.ledger li>.nm,.ledger li>p,.ledger li>.st{grid-column:2}}
+/* resource cards (TH.E home) — same card style as the rest */
+.rescard{border:1px solid var(--line,rgba(25,26,24,.14));border-radius:var(--r-card,18px);background:#fff;padding:20px}
+.rescard b{font:600 1.1rem/1.2 var(--font-h)}
+.rescard a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+.th-more a{min-height:44px;display:inline-flex;align-items:center}
+/* shared text-page layout (TH.E sub pages) */
+.textpage{max-width:720px;margin:0 auto;padding:40px 20px 24px}
+.textpage label{display:block;margin-top:14px;font-weight:600}
+.textpage input,.textpage select,.textpage textarea{width:100%;font:inherit;padding:12px;margin-top:6px;border:1px solid rgba(25,26,24,.3);background:#fff;border-radius:12px;box-sizing:border-box;min-height:44px}
+.textpage .note{font-size:.92rem;color:var(--ink-3,#5b5c58);margin-top:18px}
+.textpage a{color:var(--ink);text-decoration-color:var(--accent,#5E96E3);text-underline-offset:3px}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FFFDF6">
+<title>ThinkAI Build: AI Course to Build an App, Singapore | TH.S</title>
+<meta property="og:title" content="ThinkAI Build: AI Course to Build an App, Singapore"><meta property="og:description" content="ThinkAI Build by Thinking Hack Solutions: a beginner AI course in Singapore where students and adults turn an idea into a working website or app, add payments and launch it. No coding background needed."><meta property="og:type" content="website"><meta property="og:site_name" content="Thinking Hack"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "ThinkAI Build", "description": "From idea to a live website or app with payments, built with AI. Seven modules.", "provider": {"@type": "Organization", "name": "Thinking Hack Solutions", "founder": {"@type": "Person", "name": "Christine Sebastian"}, "areaServed": "SG"}, "url": "https://thinkai-build.vercel.app/", "offers": [{"@type": "Offer", "name": "AI Starter (free online starter)", "price": "0", "priceCurrency": "SGD"}, {"@type": "Offer", "name": "3-hour workshop", "price": "138", "priceCurrency": "SGD"}, {"@type": "Offer", "name": "4-day holiday camp", "price": "398", "priceCurrency": "SGD"}]}</script>
+<meta name="description" content="ThinkAI Build by Thinking Hack Solutions: a beginner AI course in Singapore where students and adults turn an idea into a working website or app, add payments and launch it. No coding background needed.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--wm:url(wordmark.svg)}
+.hero{padding-block:52px 44px;display:grid;gap:34px;grid-template-columns:minmax(0,1.2fr) minmax(0,.9fr);align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:28px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:10px 0 0}
+.chips li{flex:none;padding:6px 12px;border-radius:999px;font-weight:600;font-size:.9rem;border:1.5px solid var(--ink);background:#FFFDF6}
+.screen{background:#FFFDF6;border:2px solid var(--ink);border-radius:18px;box-shadow:6px 6px 0 var(--t);overflow:hidden}
+.screen .tb{display:flex;gap:6px;padding:10px 12px;border-bottom:2px solid var(--ink);background:var(--sand)}
+.screen .tb i{width:12px;height:12px;border-radius:50%;background:var(--c)}.screen .tb i+i{background:var(--y)}.screen .tb i+i+i{background:var(--g)}
+.screen .bd{padding:18px;display:grid;gap:10px}
+.msg{padding:10px 14px;border-radius:14px;max-width:88%;font-size:.95rem}
+.msg.me{background:var(--sand);justify-self:end}.msg.ai{background:#EAF6FB;border:1px solid var(--line)}
+.built{display:flex;align-items:center;gap:10px;border:1.5px dashed var(--ink);border-radius:12px;padding:10px 12px;font-weight:600}
+.mods .card{border-top:6px solid var(--k)}
+.mods .num{font-weight:700;font-size:.875rem;color:var(--soft)}
+.path{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));list-style:none;padding:0;margin:0}
+.path li{border-top:6px solid var(--k);padding-top:12px}
+.path b{display:block;font:700 1.5rem "TH Serif",serif}
+.who{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+a.tl{display:inline-block;padding:12px 0}
+.reg{display:grid;gap:30px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+@media(max-width:860px){.reg{grid-template-columns:1fr}}
+.grid.mods{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.grid.mods{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.grid.mods{grid-template-columns:1fr}}
+.card .num{display:block;margin-bottom:2px}
+p.muted{line-height:1.6}p a.tl{display:inline;min-height:0;padding:2px 0}
+input[type=checkbox]{accent-color:#3ECECE;width:20px;height:20px}
+input,select,textarea{border-radius:12px}
+</style>
+<link rel="canonical" href="https://thinkai-build.vercel.app/"><meta property="og:url" content="https://thinkai-build.vercel.app/"><meta property="og:image" content="https://thinkai-build.vercel.app/og-thinkai-build.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="th-system.css"><style>:root{--accent:#3ECECE}</style>
+<link rel="stylesheet" href="th-polish.css">
+<style id="site-polish">
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,72px);padding-block:clamp(40px,6vw,80px)}
+.hero h1{font-size:clamp(2.3rem,4.2vw,3.6rem)!important;max-width:18ch}
+.path li,.steps li{border-top-width:4px}
+.who{gap:24px}
+.scene.wide{margin:8px 0 32px;max-width:720px}
+.mods .num{color:var(--ink-3);font-size:14px;font-weight:600}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .scene{max-width:480px}}
+@media(max-width:600px){.hero{padding-block:24px 32px}}
+</style>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="th-type.css"><link rel="stylesheet" href="th-fix.css"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="th-rainbow" aria-hidden="true"></div>
+<header class="th-header"><div class="th-in">
+ <a class="brand" href="https://thinking-hack-solutions.vercel.app/"><img src="ths-lockup.svg" alt="Thinking Hack Solutions, home" height="48" width="290"></a>
+ <nav class="th-nav" aria-label="Main"><a href="#modules">Modules</a><a href="#who">Who It's for</a><a href="course.html">Course</a><a href="#join">Register</a></nav>
+ <details class="th-menu"><summary>Menu</summary><nav class="th-sheet" aria-label="Menu"><a href="#modules">Modules</a><a href="#who">Who It's for</a><a href="course.html">Course</a><a href="#join">Register</a><a href="#join">Tell me when it opens</a></nav></details>
+ <a class="btn sm th-cta" href="#join">Tell me when it opens</a>
+</div></header>
+
+<main id="main">
+<section class="wrap hero">
+ <div>
+  <h1>ThinkAI Build: From Idea to <span class="hl">Real App</span><span class="sr-only">, one people can pay for</span></h1>
+  <p class="lead">Learn to turn an idea into a working website or app using AI, add payments, and launch it. No coding background needed. You finish with a real project you can show schools and employers.</p>
+  <div class="acts"><a class="btn" href="#join">Tell me when it opens</a><a class="btn ghost" href="course.html">Open the course</a></div>
+ </div>
+ <figure class="scene" style="--ar:1000/818"><img src="img/hero.webp" alt="Over-the-shoulder view of a person at a laptop with a half-built web page layout in coloured blocks, a phone and a cup of tea" width="1000" height="818" fetchpriority="high"></figure>
+</section>
+
+<section id="modules" class="sec tint"><div class="wrap mods">
+ <h2>What You'll <span class="hl sky">Build</span></h2>
+ <p class="lead muted">Seven modules. Each one ends with a mini project and a quiz.</p>
+ <div class="grid mods">
+  <article class="card" style="--k:#FFD040"><span class="num">Module 1</span><h3>Prompts That Work</h3><p>Write clear prompts with the 4-part method and build a reusable prompt kit.</p></article>
+  <article class="card" style="--k:#FF9C4C"><span class="num">Module 2</span><h3>No-Code App Builders</h3><p>Plan screens, build, test and fix a small one-feature app with an AI builder.</p></article>
+  <article class="card" style="--k:#D94EAD"><span class="num">Module 3</span><h3>A Simple Website</h3><p>Generate a one-page site, make it yours and put it online.</p></article>
+  <article class="card" style="--k:#A666D8"><span class="num">Module 4</span><h3>A Chatbot</h3><p>Build a small helper bot with clear limits, and test that it stays on the job.</p></article>
+  <article class="card" style="--k:#5E96E3"><span class="num">Module 5</span><h3>Automation</h3><p>Turn a repeated task into a trigger, steps and result, with a person still checking.</p></article>
+  <article class="card" style="--k:#7BD974"><span class="num">Module 6</span><h3>Shipping Safely</h3><p>Protect data and keys, run a launch checklist, try test-mode payments and write a case study.</p></article>
+  <article class="card" style="--k:#FFD040"><span class="num">Module 7</span><h3>Make Money with AI</h3><p>Make honest UGC-style clips, price them as packages, find your first client and turn the work into a repeatable service.</p></article>
+ </div>
+ <p class="muted" style="margin-top:20px">New to AI? Start with the free <a class="tl" href="https://thinkai-starter.vercel.app/">ThinkAI Starter</a> first. It covers how AI works and how to use it honestly.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+ <h2>From Learning to <span class="hl moss">Earning</span></h2>
+ <ol class="path">
+  <li style="--k:#FFD040"><b>Learn</b>Finish the seven modules, their mini projects and your case study.</li>
+  <li style="--k:#3ECECE"><b>Practise</b>Students who finish strong may be invited to help on real Thinking Hack Solutions projects, when there are projects to fill.</li>
+  <li style="--k:#D94EAD"><b>Earn</b>Invited project work is paid. Places depend on the work we have, so we can't promise them.</li>
+ </ol>
+</div></section>
+
+<section id="who" class="sec tint"><div class="wrap">
+ <h2>Who It's <span class="hl">for</span></h2>
+ <figure class="scene wide" style="--ar:1000/666"><img src="img/who.webp" alt="Three pairs of hands around a table with a laptop, a notebook and a phone" width="1000" height="666" loading="lazy" decoding="async"></figure>
+ <div class="who">
+  <article class="card"><h3>Secondary and JC Students</h3><p>Build something real for your portfolio, school applications or a CCA project, and show what you made, not just what you studied.</p></article>
+  <article class="card"><h3>Adults Starting from Zero</h3><p>No tech background is fine. If you can type a message, you can follow along, one working step at a time.</p></article>
+  <article class="card"><h3>Small Business Owners</h3><p>Make your own booking page, order form or simple shop, and understand what you're paying for when you hire help.</p></article>
+ </div>
+</div></section>
+
+<section id="prices" class="sec"><div class="wrap">
+ <h2>Ways to <span class="hl sky">Start</span></h2>
+ <div class="who">
+  <article class="card"><h3>Free Online Starter</h3><p><strong>Free.</strong> The self-paced <a class="tl" href="https://thinkai-starter.vercel.app/">ThinkAI Starter</a>: how AI works and how to use it honestly.</p></article>
+  <article class="card"><h3>3-Hour Workshop</h3><p><strong>S$138.</strong> Plan and build your first working web page with AI in one session.</p></article>
+  <article class="card"><h3>4-Day Holiday Camp</h3><p><strong>S$398.</strong> All seven modules, from idea to a launched website or app and a portfolio project.</p></article>
+ </div>
+ <p class="muted small" style="margin-top:16px">Prices in SGD. No GST charged.</p>
+</div></section>
+
+<section id="join" class="sec tint"><div class="wrap reg">
+ <div>
+  <h2>Register <span class="hl berry">Interest</span></h2>
+  <p class="lead">Be first to hear when the first intake opens. We'll send the dates and schedule first. Registering costs nothing and commits you to nothing.</p>
+  <p class="muted">Prefer WhatsApp? <a class="tl" href="/api/whatsapp">Message us on WhatsApp</a> at +65 9003 0002.</p>
+ </div>
+ <div>
+  <form id="f" novalidate>
+   <label>Your name<input id="nm" name="name" autocomplete="name" required></label>
+   <label>Email or WhatsApp number<input id="ct" name="contact" autocomplete="email" required></label>
+   <label>Who is it for?<select id="wh" name="who"><option>For my child</option><option>For myself (student)</option><option>For myself (adult)</option></select></label>
+   <label>Learner's age group<select id="ag" name="age" required aria-describedby="agh"><option value="">Choose one</option><option>Under 13</option><option>13–17</option><option>18+</option></select></label>
+   <p id="agh" class="muted small">If the learner is under 13, a parent or guardian must fill in this form.</p>
+   <label id="pgw" hidden>Parent or guardian's full name<input id="pg" name="guardian" autocomplete="name" aria-describedby="agh"></label>
+   <label class="consent"><input type="checkbox" id="cs" required> <span>I agree that Thinking Hack Solutions may use my name and contact details to contact me about ThinkAI Build (dates, price, schedule). If the learner is under 13, I am their parent or guardian.</span></label>
+   <p class="muted small" id="pv">Privacy: we use your details only to contact you about ThinkAI Build, keep them for up to 12 months after the course intake closes, and never sell them. To see, correct or delete your details, or to withdraw consent, contact our Data Protection Officer, Christine Sebastian, at christinefrancessebastian@gmail.com or on WhatsApp at +65 9003 0002.</p>
+   <button class="btn" type="submit">Tell me when it opens</button>
+   <p class="muted small">Nothing is sent until you tap Send in WhatsApp.</p>
+   <p id="err" class="err" role="alert" aria-live="assertive" hidden></p>
+  </form>
+  <div id="ok" class="ok" role="status" hidden></div>
+ </div>
+</div></section>
+</main>
+
+<footer class="th-footer"><div class="th-in">
+ <a class="brand" href="https://thinking-hack-solutions.vercel.app/"><img src="ths-lockup.svg" alt="Thinking Hack Solutions, home" height="48" width="290" loading="lazy"></a>
+ <nav aria-label="Thinking Hack sites"><a href="https://thinking-hack-education.vercel.app/">Thinking Hack Education</a><a href="https://thinking-hack-solutions.vercel.app/">Thinking Hack Solutions</a><a href="https://wordwise-compass.vercel.app/" data-live="/english-compass">WordWise Compass</a><a href="https://bedrock-english.vercel.app/" data-live="/english-bedrock">Bedrock English</a><a href="https://thinkai-starter.vercel.app/">ThinkAI Starter</a><a href="https://thinkai-build.vercel.app/">ThinkAI Build</a><a href="https://thinking-hack.vercel.app/">Thinking Hack</a></nav>
+ <p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p>
+ <p class="legal">Not affiliated with MOE or SEAB</p>
+ <p class="legal fineprint">Thinking Hack Solutions is an independent provider. PSLE, O-Level and SEC are referred to only to describe the level of content.</p>
+</div></footer>
+<script>
+{
+const KEY='the_buildwithai_interest_v1';
+const f=document.getElementById('f'),ok=document.getElementById('ok'),err=document.getElementById('err');
+function load(){try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}}
+const NOTE='Nothing is sent until you tap Send in WhatsApp.';
+function wa(r){return '/api/whatsapp'+encodeURIComponent('Hi Thinking Hack Solutions, please add me to the ThinkAI Build interest list.\nName: '+r.name+'\nContact: '+r.contact+'\nFor: '+r.who+'\nAge group: '+r.age+(r.guardian?'\nParent/guardian: '+r.guardian:'')+'\nI agree you may contact me about ThinkAI Build.')}
+function thank(r){f.hidden=true;ok.hidden=false;ok.innerHTML='';const p=document.createElement('p');p.textContent='Thank you'+(r.name?', '+r.name:'')+'. Your details are saved on this device. Tap the button to send them to us on WhatsApp.';const a=document.createElement('a');a.className='btn';a.href=wa(r);a.target='_blank';a.rel='noopener';a.textContent='Open WhatsApp and send';const n=document.createElement('p');n.className='muted small';n.textContent=NOTE;ok.append(p,a,n)}
+document.getElementById('ag').addEventListener('change',e=>{document.getElementById('pgw').hidden=e.target.value!=='Under 13'});
+const prev=load();if(prev.length)thank(prev[prev.length-1]);
+f.addEventListener('submit',e=>{e.preventDefault();
+ const name=document.getElementById('nm').value.trim(),contact=document.getElementById('ct').value.trim(),who=document.getElementById('wh').value,cs=document.getElementById('cs').checked,age=document.getElementById('ag').value,guardian=document.getElementById('pg').value.trim();
+ if(!name||!contact){err.hidden=false;err.textContent='Please fill in your name and an email or WhatsApp number.';return}
+ if(!age){err.hidden=false;err.textContent="Please choose the learner's age group.";document.getElementById('ag').focus();return}
+ if(age==='Under 13'&&!guardian){err.hidden=false;err.textContent="For a learner under 13, a parent or guardian must fill in this form. Please add the parent or guardian's name.";document.getElementById('pg').focus();return}
+ if(!cs){err.hidden=false;err.textContent='Please tick the box to agree that we may contact you.';return}
+ err.hidden=true;
+ const rec={name,contact,who,age,guardian:age==='Under 13'?guardian:'',consent:true,consentText:'Contact about ThinkAI Build (dates, price, schedule); kept up to 12 months after intake closes; parent/guardian fills in if under 13',at:new Date().toString()};
+ const list=load();list.push(rec);try{localStorage.setItem(KEY,JSON.stringify(list))}catch(x){}
+ thank(rec);try{window.open(wa(rec),'_blank','noopener')}catch(x){}});
+}
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
+<script src="th-motion.js" defer></script>
+</body>
+</html>

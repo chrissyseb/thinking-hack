@@ -1,0 +1,47 @@
+/* TH.E shared type system (Dec 2026) — same as EssayLab: Inter Tight (headings), Inter (body), Caveat (handwritten accents). Self-hosted. Family names kept (TH Serif = headings) so existing references work. */
+@font-face{font-family:"TH Serif";src:url(fonts/inter-tight-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"TH Serif";src:url(fonts/inter-tight-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"TH Sans";src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"TH Sans";src:url(fonts/inter-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"TH Hand";src:url(fonts/caveat-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"TH Hand";src:url(fonts/caveat-latin-700-normal.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{--th-serif:"TH Serif","Inter Tight","Segoe UI",system-ui,sans-serif;--th-sans:"TH Sans","Inter","Segoe UI",system-ui,-apple-system,sans-serif;--th-hand:"TH Hand","Caveat",cursive;
+ --display:var(--th-serif);--body:var(--th-sans);--font-h:var(--th-serif);--font-b:var(--th-sans);--th-measure:65ch}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html body{font-family:var(--th-sans)!important;font-size:17px!important;line-height:1.62!important;font-weight:400;font-optical-sizing:auto;text-rendering:optimizeLegibility;color:var(--ink,#191A18)}
+html body :where(button,input,select,textarea,summary,label,a,td,th,li,p,span,div,dd,dt,figcaption){font-family:inherit}
+html body :where(h1,h2,h3,h4,.q,.display,.serif,.cert .nm,.val,.big,.num-big){font-family:var(--th-serif)!important;font-weight:500!important;font-optical-sizing:auto;font-variation-settings:normal;letter-spacing:-.015em;line-height:1.14;text-wrap:balance;font-style:normal}
+html body :where(h1){font-weight:300!important;line-height:1.06;letter-spacing:-.02em;font-size:clamp(36px,4.5vw,52px)!important}
+html body :where(h2){font-size:clamp(26px,3vw,36px)!important}
+html body :where(h4){font-size:1.15rem}
+html body :where(h1 em,h2 em,h3 em){font-style:italic;font-weight:inherit}
+html body :where(p,li,dd,blockquote,.lead,.sub,.desc,.note){font-size:max(17px,1rem);line-height:1.62;max-width:none}
+html body :where(p,li,dd,blockquote){max-width:var(--th-measure)}
+html body :where(.hero p,.card p,.skill p,.box p,td,th,.choice,.side p,nav p,footer p,header p,.th-footer p){max-width:none}
+html body :where(.lead){font-size:max(18px,1.12rem)}
+html body :where(.q,.qtext,.question,#q,#qtxt){font-family:var(--th-sans)!important;font-size:19px!important;line-height:1.5!important;font-weight:500!important;max-width:var(--th-measure)}
+html body :where(small,.fine,.small,.legal,figcaption,.hint-txt,.meta,.sub-meta,.tag,.pill,.code,.chip,.badge){font-size:max(14px,.875rem)!important;line-height:1.5}
+html body :where(.th-footer,footer) :where(p,li,a,span){font-size:max(14px,.875rem)!important}
+html body :where(b,strong,th){font-weight:600}
+html body :where(.btn,button,.b,input,select,textarea){font-family:var(--th-sans)!important;font-weight:600;letter-spacing:0}
+html body :where(input,select,textarea){font-size:max(16px,1rem)!important;font-weight:400}
+html body :where(nav a,header button,.th-nav a,.th-menu summary){font-size:max(15px,.95rem)!important;font-weight:500;letter-spacing:0}
+html body :where(.eyebrow,.kicker,.label,.lab,.cap,[class*=eyebrow],[class*=kicker]){font-size:max(14px,.875rem)!important;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+html body :where(.hand,.note-hand,.margin-note,[class*=handwrit]){font-family:var(--th-hand)!important;font-weight:400;letter-spacing:0}
+html body :where(a:not(.btn):not([class])){text-underline-offset:.18em;text-decoration-thickness:1.5px}
+html body :where(table){font-variant-numeric:tabular-nums}
+@media(max-width:640px){html body :where(p,li,dd,blockquote){font-size:max(17px,1.0625rem)}html body :where(.q,.qtext,.question){font-size:19px!important}}
+html body :is(p,li,dd):not(.small,.fine,.legal,.tag,.pill,.cap,.meta,.muted.small,[class*=fine],.prompt){font-size:max(17px,1.0625rem)}
+html body :is(.lede,.lead,.role,.who,.sub,.desc){font-size:max(17px,1.0625rem)}
+html body :is(h3,h4):not(.sm){font-size:max(1.2rem,18px)!important}
+html body :is(.muted,.prompt,pre,code,small,.small):not(p,li,h1,h2,h3){font-size:max(14px,.875rem)}
+html body :is(div,span)[class*=muted]:not(.hl){font-size:max(14px,.875rem)}
+
+/* Brand consistency (Dec 2026): one logo size on every Thinking Hack site, header and footer */
+html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img{height:60px!important;width:auto!important;max-width:100%}
+@media(max-width:760px){html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img{height:44px!important}}
+html body .ft img[src*="lockup"]{height:60px!important;width:auto!important}
+@media(max-width:760px){html body .ft img[src*="lockup"]{height:44px!important}}
+/* the EDUCATION line is small inside the lockup: a little taller so it stays readable */
+html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img[src*="edu-lockup"]{height:64px!important}
+@media(max-width:760px){html body :is(.th-header,.th-footer,.hd,.ft,header,footer) .brand img[src*="edu-lockup"]{height:52px!important}}
