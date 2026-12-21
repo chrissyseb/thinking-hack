@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../thinking-hack-education/th-brand.css?v=21dec"><link rel="stylesheet" href="../thinking-hack-education/th-system.css?v=21dec"><link rel="stylesheet" href="../thinking-hack-education/th-polish.css?v=21dec"><link rel="stylesheet" href="../thinking-hack-education/th-type.css?v=21dec"><link rel="stylesheet" href="../thinking-hack-education/th-fix.css?v=21dec">
+<title>Year 11 English with Miss Christine · Leedon Green</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light only;--bg:#FFFDF6;--ink:#191A18;--card:#fff;--line:#E7E2D3;--mut:#5d5d55;--hl:linear-gradient(100deg,#FFD040e0,#FF9C4Cbd);--rb:linear-gradient(90deg,#FFD040,#FF9C4C,#D94EAD,#A666D8,#5E96E3,#3ECECE)}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)!important;color:var(--ink)!important}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;line-height:1.1;margin:.2em 0 .5em;color:var(--ink)}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(26px,4vw,36px);margin-top:1.2em}h3{font-size:21px;font-weight:500}
+mark{background:var(--hl);color:#191A18;padding:0 .15em;border-radius:4px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0}
+.rb{height:6px;background:var(--rb);border-radius:6px;margin:8px 0 18px}
+button{font:600 15px Inter,sans-serif;min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.pri{background:#191A18;color:#FFFDF6;border-color:#191A18}
+:focus-visible{outline:3px solid #5E96E3;outline-offset:2px}
+textarea,input,select{font:16px Inter,sans-serif;width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff!important;color:#191A18!important}
+textarea{min-height:110px;resize:vertical}
+label{font-weight:600;display:block;margin:12px 0 4px}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+blockquote{margin:8px 0 14px;padding:14px 18px;border-left:4px solid #FFD040;background:#FFF8E1;border-radius:0 12px 12px 0;white-space:pre-line}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tabs button[aria-selected=true]{background:#191A18;color:#FFFDF6}
+.tabs button[disabled]{opacity:.45;cursor:not-allowed}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.flip{min-height:120px;border-radius:16px;border:1px solid var(--line);background:#fff;padding:16px;cursor:pointer;text-align:left;width:100%}
+.flip b{display:block;font-size:18px;margin-bottom:6px}.flip .back{display:none;color:var(--mut)}.flip.on .back{display:block}.flip.on .hint{display:none}
+.hint{color:var(--mut);font-size:14px}
+.timer{font:800 34px "Inter Tight",sans-serif}
+.pill{display:inline-block;padding:2px 10px;border-radius:99px;background:#191A18;color:#FFFDF6;font-size:13px;font-weight:600}
+</style></head><body>
+<header class="th-header"><div class="th-in"><a class="brand" href="https://chrissyseb.github.io/thinking-hack/thinking-hack-education/"><img src="../thinking-hack-education/th-edu-lockup.svg" alt="Thinking Hack Education" height="56" width="185"></a><a class="btn sm th-cta" href="https://chrissyseb.github.io/thinking-hack/the-anywhere/" target="_blank" rel="noopener">TH.E Anywhere</a></div></header>
+<main class="wrap">
+<p style="margin-top:28px"><span class="pill">Year 11 English · Leedon Green</span></p>
+<h1>English with <mark>Miss Christine</mark></h1>
+<p>Exam Preparation Specialist · Thinking Hack Education. Your work on this page saves on this device.</p>
+<div class="rb"></div>
+<div class="tabs" role="tablist">
+<button role="tab" data-t="l1" aria-selected="true">Lesson 1 · Where you are now</button>
+<button role="tab" data-t="l2" disabled>Lesson 2 · 🔒</button>
+<button role="tab" data-t="l3" disabled>Lesson 3 · 🔒</button>
+</div>
+
+<section id="l1">
+<h2>Part 1 · About you</h2>
+<div class="card">
+<label for="a-course">Which English course are you taking?</label>
+<select id="a-course"><option value="">Choose one</option><option>IB English A: Language and Literature (SL)</option><option>IB English A: Language and Literature (HL)</option><option>IB English A: Literature (SL)</option><option>IB English A: Literature (HL)</option><option>IB English B</option><option>HSC English Advanced</option><option>HSC English Standard</option><option>IGCSE / other</option><option>Not sure</option></select>
+<label for="a-texts">Which texts or topics are you studying this year?</label><textarea id="a-texts" placeholder="Novels, plays, poems, films, non-literary texts…"></textarea>
+<label for="a-grade">Your latest English grade or mark, and your target</label><input id="a-grade" placeholder="e.g. 4 now, aiming for 6">
+<label for="a-hard">What feels hardest in English right now?</label><textarea id="a-hard" placeholder="Be honest — this helps us plan."></textarea>
+<label for="a-due">Anything due soon? (essay, IO, test, assignment)</label><input id="a-due">
+</div>
+
+<h2>Part 2 · How English is marked</h2>
+<div class="card"><p>Whatever your course, examiners reward the same four things. Tap each card.</p>
+<div class="grid" id="crit"></div></div>
+
+<h2>Part 3 · The analysis toolkit</h2>
+<div class="card"><p>Strong analysis answers three questions every time:</p>
+<table><tr><th>WHAT</th><td>What is the writer saying? (your claim)</td></tr><tr><th>HOW</th><td>Which technique, with a short quote as evidence</td></tr><tr><th>WHY</th><td>The effect on the reader, and why the writer wants that effect</td></tr></table>
+<p style="margin-top:14px">Tap a technique to see what it is and what to ask about it.</p>
+<div class="grid" id="tech"></div></div>
+
+<h2>Part 4 · Diagnostic: unseen text</h2>
+<div class="card">
+<p><b>Read the text below, then answer the question.</b> You have 45 minutes. Plan for 5 minutes first.</p>
+<blockquote id="txt">THE LAST STALL ON THE CORNER
+
+For thirty-one years, Uncle Lim has opened his shutters at 5.40 every morning.
+Not 5.30. Not 6.00. 5.40 — because that is when the first bus driver comes off his night shift, and that driver, whoever he is that year, likes his kopi before anyone else is awake to talk to him.
+
+The coffee shop around him has changed three times. The plastic stools became steel stools, then wooden ones that cost more than his weekly takings. A bubble-tea counter arrived, glowed pink for eighteen months, and left. Through all of it, his corner stays the same: one kettle, one cloth sock filter stained the colour of old wood, one tin of condensed milk with the lid bent from opening.
+
+"Why don't you retire?" customers ask him. They mean it kindly.
+
+He laughs, and keeps pouring. The coffee falls in a long brown ribbon from a height, cooling as it travels, the way his father taught him. He never spills.
+
+Next month the building will be sold. The notice is taped beside his menu, in a font so neat it looks embarrassed to be there.
+
+At 5.40 tomorrow, the shutters will go up anyway.</blockquote>
+<p><b>Question:</b> How does the writer use language and structure to present Uncle Lim and his attitude to change?</p>
+<p class="timer" id="tm">45:00</p><button class="pri" id="go">Start timer</button> <button id="rs">Reset</button>
+<label for="a-plan">My plan (5 minutes)</label><textarea id="a-plan" placeholder="Main idea · 3 points · quotes for each"></textarea>
+<label for="a-ans">My answer</label><textarea id="a-ans" style="min-height:320px" placeholder="Start with a clear thesis sentence that answers the question."></textarea>
+<p class="hint" id="wc">0 words</p>
+</div>
+
+<h2>Part 5 · Reflection</h2>
+<div class="card">
+<label for="a-r1">Which part of the answer felt easiest?</label><textarea id="a-r1"></textarea>
+<label for="a-r2">Where did you get stuck?</label><textarea id="a-r2"></textarea>
+</div>
+</section>
+<section id="l2" hidden><h2>Lesson 2</h2><p>Opens after Lesson 1.</p></section>
+<section id="l3" hidden><h2>Lesson 3</h2><p>Opens after Lesson 2.</p></section>
+</main>
+<footer class="th-footer"><div class="th-in"><a class="brand" href="https://chrissyseb.github.io/thinking-hack/thinking-hack-education/"><img src="../thinking-hack-education/th-edu-lockup.svg" alt="Thinking Hack Education" height="56" width="185" loading="lazy"></a><p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p><p class="legal">Not affiliated with IBO, NESA or Cambridge</p></div></footer>
+<script>
+const $=i=>document.getElementById(i),K='th-leedon-eng';let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const CR=[['Understanding','Do you show you understand what the text means, beyond the surface? Is your reading supported with references?'],['Analysis','Do you explain HOW techniques create meaning and effect — not just name them?'],['Focus & organisation','Is there a clear thesis? Does every paragraph push the argument forward in a logical order?'],['Language','Is your writing precise, formal and varied, using the right terms?']];
+const TE=[['Diction','Word choice. Ask: why THIS word and not a plainer one?'],['Imagery','Pictures in the reader\'s mind. Ask: what does it make us see or feel?'],['Structure','Order, paragraph length, openings and endings. Ask: why is this here, and why so short or long?'],['Repetition','Repeated words or ideas. Ask: what is being stressed?'],['Contrast','Two things placed against each other. Ask: what does the difference show?'],['Tone','The writer\'s attitude. Ask: admiring, sad, ironic, angry?'],['Personification','Human qualities given to things. Ask: what feeling does this create?'],['Symbol','An object that stands for a bigger idea. Ask: what could it represent?']];
+const fl=(id,a)=>$(id).innerHTML=a.map(x=>`<button class="flip" type="button"><b>${x[0]}</b><span class="hint">Tap to reveal</span><span class="back">${x[1]}</span></button>`).join('');
+fl('crit',CR);fl('tech',TE);document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+S.a=S.a||{};document.querySelectorAll('[id^=a-]').forEach(e=>{if(S.a[e.id])e.value=S.a[e.id];e.addEventListener('input',()=>{S.a[e.id]=e.value;save();wc()})});
+function wc(){const n=($('a-ans').value.trim().match(/\S+/g)||[]).length;$('wc').textContent=n+' words'}wc();
+let left=S.left??2700,iv=null;const show=()=>{const m=Math.floor(left/60),s=left%60;$('tm').textContent=m+':'+String(s).padStart(2,'0')};show();
+$('go').onclick=()=>{if(iv){clearInterval(iv);iv=null;$('go').textContent='Resume';return}$('go').textContent='Pause';iv=setInterval(()=>{if(left>0){left--;S.left=left;save();show()}else{clearInterval(iv);iv=null;$('tm').textContent='Time!'}},1000)};
+$('rs').onclick=()=>{clearInterval(iv);iv=null;left=2700;S.left=left;save();show();$('go').textContent='Start timer'};
+document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{if(b.disabled)return;document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));['l1','l2','l3'].forEach(s=>$(s).hidden=s!==b.dataset.t)});
+</script>
+<script id="top-on-load">addEventListener("load",()=>setTimeout(()=>scrollTo(0,0),50))</script>
+</body></html>
