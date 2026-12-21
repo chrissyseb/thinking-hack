@@ -66,9 +66,13 @@ blockquote{margin:8px 0 14px;padding:14px 18px;border-left:4px solid #FFD040;bac
 <p style="margin-top:14px">Tap a technique to see what it is and what to ask about it.</p>
 <div class="grid" id="tech"></div></div>
 
-<h2>Part 4 · Diagnostic: unseen text</h2>
+<h2>Part 4A · Diagnostic: WordWise Compass level check</h2>
+<div class="card" style="border-top:6px solid #FFD040"><p>30 questions, about 15 minutes. It shows your English level for grammar and vocabulary. Do it on your own, then show Miss Christine your result.</p>
+<p><a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="https://chrissyseb.github.io/thinking-hack/english-compass/" target="_blank" rel="noopener">Open WordWise Compass</a></p>
+<label for="a-compass">My Compass result</label><input id="a-compass" placeholder="Write your level / score here"></div>
+<h2>Part 4B · Diagnostic: unseen text</h2>
 <div class="card">
-<p><b>Read the text below, then answer the question.</b> You have 45 minutes. Plan for 5 minutes first. Do the text your course uses (your Miss Christine will tell you).</p>
+<p><b>Read the text below, then answer the question.</b> You have 40 minutes. Plan for 5 minutes first. Do the text your course uses (your Miss Christine will tell you).</p>
 <blockquote id="txt">THE LAST STALL ON THE CORNER
 
 For thirty-one years, Uncle Lim has opened his shutters at 5.40 every morning.
@@ -96,7 +100,7 @@ Wake to river light. Swim above the city. Let your children grow up where the fu
 Only 40 units. Only once.
 Register your interest today — before tomorrow belongs to someone else.</blockquote>
 <p><b>Question B:</b> How does the advertisement use language and visual features to persuade its audience?</p>
-<p class="timer" id="tm">45:00</p><button class="pri" id="go">Start timer</button> <button id="rs">Reset</button>
+<p class="timer" id="tm">40:00</p><button class="pri" id="go">Start timer</button> <button id="rs">Reset</button>
 <label for="a-plan">My plan (5 minutes)</label><textarea id="a-plan" placeholder="Main idea · 3 points · quotes for each"></textarea>
 <label for="a-ans">My answer</label><textarea id="a-ans" style="min-height:320px" placeholder="Start with a clear thesis sentence that answers the question."></textarea>
 <p class="hint" id="wc">0 words</p>
@@ -172,9 +176,9 @@ const fl=(id,a)=>$(id).innerHTML=a.map(x=>`<button class="flip" type="button"><b
 fl('crit',CR);fl('tech',TE);document.querySelectorAll('.flip').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
 S.a=S.a||{};document.querySelectorAll('[id^=a-]').forEach(e=>{if(S.a[e.id])e.value=S.a[e.id];e.addEventListener('input',()=>{S.a[e.id]=e.value;save();wc()})});
 function wc(){const n=($('a-ans').value.trim().match(/\S+/g)||[]).length;$('wc').textContent=n+' words'}wc();
-let left=S.left??2700,iv=null;const show=()=>{const m=Math.floor(left/60),s=left%60;$('tm').textContent=m+':'+String(s).padStart(2,'0')};show();
+let left=S.left??2400,iv=null;const show=()=>{const m=Math.floor(left/60),s=left%60;$('tm').textContent=m+':'+String(s).padStart(2,'0')};show();
 $('go').onclick=()=>{if(iv){clearInterval(iv);iv=null;$('go').textContent='Resume';return}$('go').textContent='Pause';iv=setInterval(()=>{if(left>0){left--;S.left=left;save();show()}else{clearInterval(iv);iv=null;$('tm').textContent='Time!'}},1000)};
-$('rs').onclick=()=>{clearInterval(iv);iv=null;left=2700;S.left=left;save();show();$('go').textContent='Start timer'};
+$('rs').onclick=()=>{clearInterval(iv);iv=null;left=2400;S.left=left;save();show();$('go').textContent='Start timer'};
 document.querySelectorAll('[role=tab]').forEach(b=>b.onclick=()=>{if(b.disabled)return;document.querySelectorAll('[role=tab]').forEach(x=>x.setAttribute('aria-selected',x===b));['l1','l2','l3','l4'].forEach(s=>$(s).hidden=s!==b.dataset.t)});
 </script>
 <script id="top-on-load">addEventListener("load",()=>setTimeout(()=>scrollTo(0,0),50))</script>
