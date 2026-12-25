@@ -41,7 +41,7 @@ pills('fq',F.map(function(f){return f+'× a week'}),function(){return S.fq},func
 pills('wk',W.map(function(w){return w+' weeks'}),function(){return S.wk},function(i){S.wk=i;fee()});var hs0=document.getElementById('fc-hours');if(hs0)hs0.onchange=fee;fee()}
 
 /* Pacing (current SEAB paper formats) */
-var P=[['PSLE English Paper 1',70,55],['PSLE English Paper 2',110,95],['PSLE Maths Paper 1',60,45],['PSLE Maths Paper 2',90,55],['PSLE Science',105,100],['O-Level English Paper 2',110,50],['GP Paper 1',90,50],['GP Paper 2',90,50]],pm=$('#p-min'),pk=$('#p-marks'),pq=$('#p-q'),pi=4;
+var P=[['PSLE English Paper 1',70,50],['PSLE English Paper 2',110,90],['PSLE Maths Paper 1',70,50],['PSLE Maths Paper 2',80,50],['PSLE Science',105,100],['O-Level English Paper 2',110,50],['GP Paper 1',90,50],['GP Paper 2',90,50]],pm=$('#p-min'),pk=$('#p-marks'),pq=$('#p-q'),pi=4;
 function pace(){var a=+pm.value,b=+pk.value,c=+pq.value;if(!(a>0&&b>0&&c>0)){$('#pace-line').textContent='Fill in all three boxes.';$('#pace-total').textContent='';return}var r=T.pace(a,b,c);$('#pace-line').textContent=r.line;$('#pace-total').textContent=r.total}
 if(pm){var setP=function(i){pi=i;pm.value=P[i][1];pk.value=P[i][2];pace()};pills('paper',P.map(function(p){return p[0]}),function(){return pi},setP);setP(4);[pm,pk,pq].forEach(function(e){e.oninput=pace})}
 
@@ -60,7 +60,7 @@ if($('#finder')){pills('bn',BN.map(function(b){return b.label}),function(){retur
 $('#bn-go').onclick=function(){var b=BN[bi].b;$('#b-exam').value=b[0];$('#b-subj').value=b[1];$('#b-need').value=b[2];brief()}}
 
 /* Brief → WhatsApp */
-var go=$('#b-go');function brief(){var t='Hi Christine, I\'d like a TH.E Specialist. Exam: '+$('#b-exam').value+'. Subject: '+$('#b-subj').value+'. Needs most help with: '+$('#b-need').value+'.';go.href='https://wa.me/6590030002?text='+encodeURIComponent(t)}
+var go=$('#b-go');function brief(){var t='Hi, I\'d like to find a TH.E Specialist. Exam: '+$('#b-exam').value+'. Subject: '+$('#b-subj').value+'. Needs most help with: '+$('#b-need').value+'.';go.href='https://wa.me/6590030002?text='+encodeURIComponent(t)}
 if(go){['#b-exam','#b-subj','#b-need'].forEach(function(s){$(s).onchange=brief});brief()}
 })();
 if(typeof module!=='undefined')module.exports=globalThis.THTools;

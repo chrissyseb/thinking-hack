@@ -5,46 +5,54 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#FFFDF6">
 <title>Enquire about tuition · Thinking Hack Education</title>
 <meta name="description" content="Send a tuition enquiry for Thinking Hack Education in Singapore. Fill in the form, and it opens a WhatsApp message to us with your details. Nothing is stored on this page.">
-<link rel="stylesheet" href="th-system.css?v=20dec3"><link rel="stylesheet" href="th-polish.css?v=20dec3"><link rel="stylesheet" href="th-type.css?v=20dec3"><link rel="stylesheet" href="th-fix.css?v=20dec3">
+<link rel="stylesheet" href="th-system.css?v=26dec1"><link rel="stylesheet" href="th-polish.css?v=26dec1"><link rel="stylesheet" href="th-type.css?v=26dec1"><link rel="stylesheet" href="th-fix.css?v=26dec1">
 <style>.textpage .note{border-left:6px solid #FFD040;background:#fff;padding:14px 16px;margin:20px 0;border-radius:0 12px 12px 0}.textpage ol{padding-left:1.2em}.textpage li{margin:.6em 0}.textpage h1{margin:.4em 0}.textpage h2{margin-top:1.8em}.textpage button{margin-top:20px}</style>
 <link rel="canonical" href="https://thinking-hack-education.vercel.app/enquire.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Thinking Hack Education"><meta property="og:title" content="Enquire about tuition · Thinking Hack Education"><meta property="og:description" content="Send a tuition enquiry for Thinking Hack Education in Singapore. Fill in the form, and it opens a WhatsApp message to us with your details. Nothing is stored on this page."><meta property="og:url" content="https://thinking-hack-education.vercel.app/enquire.html"><meta property="og:image" content="https://thinking-hack-education.vercel.app/og-the-site.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Enquire about tuition · Thinking Hack Education"><meta name="twitter:description" content="Send a tuition enquiry for Thinking Hack Education in Singapore. Fill in the form, and it opens a WhatsApp message to us with your details. Nothing is stored on this page."><meta name="twitter:image" content="https://thinking-hack-education.vercel.app/og-the-site.png">
+<link rel="stylesheet" href="th-agency.css?v=26dec1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="th-rainbow" aria-hidden="true"></div>
 <header class="th-header"><div class="th-in">
  <a class="brand" href="index.html"><img src="th-edu-lockup.svg" alt="Thinking Hack Education, home" height="56" width="185"></a>
- <nav class="th-nav" aria-label="Main"><a href="index.html#specialist">Find a Specialist</a><a href="index.html#resources">Resources</a><a href="tools.html">Parent Tools</a><a href="gives.html">TH.E Gives</a><a href="enquire.html">Enquire</a></nav>
- <details class="th-menu"><summary>Menu</summary><nav class="th-sheet" aria-label="Menu"><a href="index.html#specialist">Find a Specialist</a><a href="index.html#resources">Resources</a><a href="tools.html">Parent Tools</a><a href="gives.html">TH.E Gives</a><a href="enquire.html">Enquire</a><a href="https://wa.me/6590030002" target="_blank" rel="noopener">WhatsApp us</a></nav></details>
- <a class="btn sm th-cta" href="https://wa.me/6590030002" target="_blank" rel="noopener">WhatsApp us</a>
+ <nav class="th-nav" aria-label="Main"><a href="specialists.html">Specialists</a><a href="subjects.html">Subjects</a><a href="rates.html">Rates</a><a href="how-it-works.html">How It Works</a><a href="resources.html">Resources</a><a href="gives.html">TH.E Gives</a></nav>
+ <details class="th-menu"><summary>Menu</summary><nav class="th-sheet" aria-label="Menu"><a href="specialists.html">Specialists</a><a href="subjects.html">Subjects</a><a href="rates.html">Rates</a><a href="how-it-works.html">How It Works</a><a href="resources.html">Resources</a><a href="gives.html">TH.E Gives</a><a href="tools.html">Parent Tools</a><a href="guides.html">Parent Guides</a><a href="join.html">Become a Specialist</a><a href="enquire.html">Enquire</a><a href="https://wa.me/6590030002" target="_blank" rel="noopener">WhatsApp us</a></nav></details>
+ <a class="btn sm th-cta" href="enquire.html">Enquire</a>
 </div></header>
 <main id="main" class="textpage">
 <h1>Enquire About Tuition</h1>
-<p>Fill in the form to send us an enquiry. We reply to you directly.</p>
-<form id="f" onsubmit="event.preventDefault();this.innerHTML='<p>Thank you. Enquiries are coming soon, so please check back.</p>'">
-<label>Parent or student name<input id="n" required autocomplete="name"></label>
-<label>Student's level
-<select id="lv" required>
-<option value="">Choose</option>
-<option>Primary (up to PSLE)</option>
-<option>Secondary (up to O-Levels)</option>
-<option>JC (up to A-Levels)</option>
-</select></label>
-<label>Subjects
-<input id="sub" placeholder="e.g. English, Maths" required></label>
-<label>Preferred days and time<input id="tm" placeholder="e.g. weekday evenings"></label>
-<label>Anything we should know<textarea id="msg" rows="3"></textarea></label>
-<button class="btn" type="submit">Send enquiry</button>
-<p class="note">We use your details only to reply to this enquiry. This page stores nothing. Not affiliated with MOE or SEAB.</p>
+<p>Tell us what your child needs. WhatsApp opens with your message typed out, and nothing is sent until you press send.</p>
+<form id="f">
+<label>Your name<input id="n" required autocomplete="name" maxlength="80"></label>
+<label>Student's level<select id="lv" required><option value="">Choose</option><option>P1 to P4</option><option>P5</option><option>P6 (PSLE)</option><option>Sec 1</option><option>Sec 2</option><option>Sec 3</option><option>Sec 4 or 5 (O-Level, SEC)</option><option>IP</option><option>JC1</option><option>JC2</option><option>IB or international school</option><option>Private candidate</option></select></label>
+<label>Subjects<input id="sub" placeholder="e.g. PSLE English, Biology" required maxlength="120"></label>
+<label>What needs the most help? (optional)<input id="need" placeholder="e.g. composition, open-ended answers" maxlength="160"></label>
+<label>Area, or online<input id="ar" placeholder="e.g. Bishan" required maxlength="80"></label>
+<label>Days and times that suit<input id="tm" placeholder="e.g. weekday evenings" required maxlength="120"></label>
+<label>Anything else? (optional)<textarea id="msg" rows="3" maxlength="500"></textarea></label>
+<button class="btn" type="submit">Continue on WhatsApp</button>
+<p class="note" id="done" role="status" hidden>WhatsApp should have opened with your message. If it didn't, <a id="again" href="https://wa.me/6590030002" target="_blank" rel="noopener">open it here</a>.</p>
+<p class="note">No matching fee, no deposit, no contract. This page doesn't store your details. See <a href="privacy.html">Privacy</a>.</p>
 </form>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},q=new URLSearchParams(location.search);
+if(q.get('subject'))$('sub').value=q.get('subject').slice(0,120);
+$('f').addEventListener('submit',function(e){e.preventDefault();
+var v=function(i){return $(i).value.trim()},t=['Hi, I\'d like to find a specialist.','Name: '+v('n'),'Level: '+v('lv'),'Subjects: '+v('sub')];
+if(v('need'))t.push('Needs help with: '+v('need'));t.push('Area: '+v('ar'),'Days and times: '+v('tm'));if(v('msg'))t.push('Notes: '+v('msg'));
+var u='https://wa.me/6590030002?text='+encodeURIComponent(t.join('\n'));$('again').href=u;$('done').hidden=false;
+var w=window.open(u,'_blank');if(w)w.opener=null;})})();
+</script>
 </main>
 <footer class="th-footer"><div class="th-in">
  <a class="brand" href="index.html"><img src="th-edu-lockup.svg" alt="Thinking Hack Education, home" height="56" width="185" loading="lazy"></a>
- <nav aria-label="Thinking Hack sites"><a href="https://thinking-hack-education.vercel.app/">Thinking Hack Education</a><a href="https://wordwise-compass.vercel.app/" data-live="/english-compass">WordWise Compass</a><a href="https://bedrock-english.vercel.app/" data-live="/english-bedrock">Bedrock English</a><a href="https://thinking-hack.vercel.app/">Thinking Hack</a></nav>
+ <div class="ag-foot"><nav aria-label="Tuition"><b>Tuition</b><a href="specialists.html">Our Specialists</a><a href="subjects.html">Subjects</a><a href="rates.html">Rates</a><a href="areas.html">Areas</a><a href="how-it-works.html">How It Works</a><a href="enquire.html">Enquire</a></nav><nav aria-label="For Parents"><b>For Parents</b><a href="tools.html">Parent Tools</a><a href="guides.html">Parent Guides</a><a href="faq.html">Parent FAQ</a><a href="resources.html">Resources</a><a href="gives.html">TH.E Gives</a></nav><nav aria-label="Practice at Home"><b>Practice at Home</b><a href="https://the-anywhere.vercel.app/">TH.E Anywhere</a><a href="https://thinking-hack-exam-notes.vercel.app/">Thinking Hack Exam Notes</a><a href="https://wordwise-compass.vercel.app/">WordWise Compass</a><a href="https://bedrock-english.vercel.app/">Bedrock English</a><a href="https://vocabobby.vercel.app/">VocaBobby</a><a href="https://essaylab-sg.vercel.app/">EssayLab</a></nav><nav aria-label="Thinking Hack"><b>Thinking Hack</b><a href="join.html">Become a Specialist</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="https://thinking-hack.vercel.app/">Thinking Hack Group</a></nav></div>
  <p class="legal copy" translate="no">Thinking Hack™ · Thinking Hack Education™ · TH.E™ · TH.E Anywhere™ · VocaBobby™ · EssayLab™ · WordWise Compass™ · Bedrock English™ · Thinking Hack Exam Notes™ · © Christine Sebastian, all rights reserved, no copying</p>
  <p class="legal">Not affiliated with MOE or SEAB</p>
+ <p class="legal fineprint">Thinking Hack Education is an independent provider. PSLE and SEC are referred to only to describe the level of content.</p>
 </div></footer>
 
 
+<script>document.addEventListener("click",function(e){var a=e.target.closest(".th-sheet a");if(a){var d=a.closest("details.th-menu");if(d)d.open=false}});</script>
 </body>
 </html>
